@@ -79,11 +79,13 @@ Obtén primero catálogos, compatibilidad y reglas del connector (para la fecha 
 
 - **Tipo I (Ingreso):** MetodoPago y FormaPago obligatorios; al menos un
   concepto; SubTotal = suma de importes; Total = SubTotal − Descuento +
-  Traslados − Retenciones.
+  contribuciones trasladadas − retenciones, incluidos los componentes locales aplicables (RC-013).
 - **Tipo E (Egreso):** identifica la operación que originó el ajuste. En descuentos globales a futuro aplica el procedimiento del Apéndice 5 de la guía SAT y verifica la relación en la etapa que corresponda.
 - **Tipo P (Pago):** SubTotal y Total en 0; sin FormaPago/MetodoPago en el
   Comprobante; complemento Pagos 2.0 con documentos relacionados; montos
   que no excedan saldos.
+
+- **Tipo N (Nómina) y T (Traslado)**. Aplica los controles comunes del connector. Verifica la ausencia de FormaPago en ambos tipos y que el SubTotal de T sea cero. Revisa por separado el complemento de nómina o, cuando corresponda, Carta Porte. Si faltan las reglas específicas, identifica qué aspectos quedan pendientes y limita la conclusión a los campos comprobados.
 
 ## Errores comunes a destacar proactivamente
 
