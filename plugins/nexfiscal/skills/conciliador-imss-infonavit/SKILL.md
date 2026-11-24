@@ -212,7 +212,7 @@ Pide solo lo que falte, y acepta que el usuario suba el PDF:
 
 ## Para qué sirve el resultado
 
-Identifica qué ramos y días aporta cada fuente. Para enero–febrero, verifica que el cálculo distinga las vigencias de enero y febrero y los días efectivamente cotizados en cada mes. Si un dato parcial impide separar periodos, solicita el desglose. Resume diferencias sólo sobre los componentes comparables. Indica los omitidos por separado y evita dar por conciliado todo el bimestre si únicamente se comparó retiro.
+Identifica qué ramos y días aporta cada fuente. Para enero–febrero, verifica que el cálculo distinga las vigencias de enero y febrero y los días efectivamente cotizados en cada mes. Si un dato parcial impide separar periodos, solicita `dias_cotizados_por_mes` y comprueba que sumen los días del bimestre. Distingue el cero documentado de un concepto ausente. Resume diferencias sólo sobre los componentes comparables. Indica los omitidos por separado y evita dar por conciliado todo el bimestre si únicamente se comparó retiro.
 
 Ante una diferencia, verifica SUA, movimientos, pagos previos y la determinación procedente antes de indicar una aclaración, corrección o nueva línea de captura. Una diferencia de cálculo por sí sola no acredita un saldo a favor ni un crédito fiscal exigible.
 

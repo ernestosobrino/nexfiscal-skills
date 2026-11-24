@@ -70,7 +70,8 @@ Llama a `estado_suscripcion` antes del primer cálculo:
 - Para ISN identifica entidad, periodo y si la base mensual del patrón corresponde sólo al trabajador. En SIN y QRO pide `base_gravada_mensual_patron` y `base_corresponde_solo_trabajador`. En QRO confirma `deduccion_mensual_disponible_qro` con el papel de trabajo o declaración estatal del mismo mes. Documenta la aplicación patronal única de la deducción del art. 72 de la Ley de Hacienda estatal. Para TAB/YUC pregunta si aplica `ente_publico_tasa_especial`. Cuando el impuesto o su distribución individual queden pendientes, identifica el costo como parcial y presenta el motivo.
 - Pide la prima declarada de riesgos de trabajo o la clase I–V si corresponde usar prima media. Si se desconoce, presenta cualquier escenario como estimación y deja la prima por confirmar.
 - Verifica el área del salario mínimo y el salario diario. Si el trabajador percibe como cuota diaria el salario mínimo, el art. 36 LSS pone a cargo del patrón la cuota obrera. Muestra por separado la cuota calculada, lo que absorbe el patrón y lo descontado al trabajador.
-- `fecha_calculo` solo para cálculos retroactivos o de otra fecha.
+- Confirma si en todo el mes percibe únicamente un salario mínimo (`solo_salario_minimo_en_mes`) para aplicar el art. 96 LISR. Para el subsidio solicita el ingreso gravado del mes calendario y el subsidio previo del mes (`ingreso_gravado_calendario_mes` y `subsidio_previo_mes`). Si faltan acumulados, identifica la retención o subsidio pendiente de conciliación mensual.
+- `fecha_calculo` sólo para cálculos retroactivos o de otra fecha.
 
 ### Para finiquito (`calcular_finiquito`)
 - Fecha de ingreso y fecha de baja.
