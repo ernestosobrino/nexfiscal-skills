@@ -65,14 +65,13 @@ Llama a `estado_suscripcion` antes del primer cálculo:
 ### Para pago extemporáneo (`calcular_actualizacion_recargos`)
 - Monto histórico de la contribución omitida (`monto`).
 - Fecha de vencimiento original (`fecha_vencimiento`). Ayuda al usuario a
-  determinarla: contribuciones federales mensuales vencen el día 17 del mes
+  determinarla a partir de la obligación, el calendario de días inhábiles y las facilidades que correspondan. Como referencia, numerosas contribuciones federales mensuales vencen el día 17 del mes
   siguiente; cuotas IMSS mensuales el día 17; RCV e INFONAVIT por bimestre,
   el día 17 del mes siguiente al bimestre (ej. ene-feb → 17 de marzo).
 - Fecha en que pretende pagar (`fecha_pago`; si se omite, el backend usa hoy).
 - `tipo`: `sat` (default), `imss` o `infonavit` — ajusta los fundamentos; las
   tasas del CFF aplican por supletoriedad.
-- Si hay multa determinada y conocida, su monto histórico (`multa_monto`): el
-  confirma el vencimiento propio de la multa y muestra su actualización conforme al art. 70 CFF. Si faltan esos datos, informa la multa por separado y el total pendiente.
+- Si hay multa determinada y conocida, solicita su monto histórico (`multa_monto`) y su vencimiento propio (`fecha_vencimiento_multa`) y muestra su actualización conforme al art. 70 CFF. Si faltan esos datos, informa la multa por separado y el total pendiente.
 - Si solo quiere la actualización sin recargos: `incluir_recargos: false`.
 
 ### Para saldo a favor (`sentido: saldo_a_favor`)
@@ -80,7 +79,7 @@ Llama a `estado_suscripcion` antes del primer cálculo:
 - Fecha en que se generó: presentación de la declaración con saldo a favor o
   del pago de lo indebido (`fecha_vencimiento`).
 - Fecha estimada de la devolución o compensación (`fecha_pago`).
-- El backend solo actualiza (Art. 22-A CFF): no se causan recargos.
+- Para devolución aplica arts. 17-A y 22 CFF, y para compensación arts. 17-A y 23. Los posibles intereses a cargo del fisco del art. 22-A requieren una determinación separada.
 
 ### Para parcialidades o diferido (`calcular_pago_en_parcialidades`)
 - Saldo autorizado a la fecha de autorización (`saldo_autorizado`) — debe
@@ -90,7 +89,7 @@ Llama a `estado_suscripcion` antes del primer cálculo:
 - Plazo en meses (`plazo_meses`, 1-36; diferido máximo 12).
 - `modalidad`: `parcialidades` (default) o `diferido` (pago único del saldo con recargos al vencimiento).
 - Porcentaje de pago inicial (`pago_inicial_pct`, mínimo de ley 20%).
-- Fecha de autorización (`fecha_autorizacion`) — resuelve la tasa vigente.
+- Pide la fecha de presentación de la solicitud (`fecha_solicitud`), que determina la tasa, y registra por separado la fecha de autorización (`fecha_autorizacion`).
 
 ## Cálculo preliminar por INPC pendiente
 
@@ -138,7 +137,7 @@ conocimiento propio — **los valores (INPC, tasas, montos de multas), jamás**:
 
 - **Espontaneidad.** Verifica los supuestos y excepciones del art. 73 CFF antes de determinar si procede multa.
 - **Multa por omisión.** El art. 76 CFF fija porcentajes sobre contribuciones omitidas. Comprueba el supuesto, la base y las reducciones que procedan. Para actualizar una multa ya determinada identifica su propio vencimiento (art. 70 CFF).
-- **Plazo y recargos.** El art. 67 CFF regula caducidad de facultades. El art. 146 regula prescripción de créditos exigibles, con reglas de interrupción y suspensión. El límite ordinario de cinco años de recargos del art. 21 tiene excepciones expresas. Pide los antecedentes del caso antes de concluir que se extinguió una obligación o que aplica el límite ordinario.
+- **Plazo y recargos.** El art. 67 CFF regula caducidad de facultades. El art. 146 regula prescripción de créditos exigibles, con reglas de interrupción y suspensión. El límite ordinario de cinco años de recargos del art. 21 tiene excepciones expresas. Pide los antecedentes del caso antes de concluir que se extinguió una obligación o que aplica el límite ordinario. Si excede 60 meses, confirma `procede_excepcion_art67` sólo con evidencia.
 - **Pagos a plazo.** Revisar las exclusiones de art. 66-A, fracción VI del CFF, incluidos los periodos, comercio exterior y contribuciones retenidas, trasladadas o recaudadas, así como facilidades expresas aplicables. Presenta el ejercicio como simulación mientras falte la autorización. En parcialidades presenta mensualidades iguales y ajuste final de redondeo. En diferido presenta el pago inicial y un único pago al vencimiento.
 - **Aplicación de pagos y garantía.** Distingue el orden ordinario del art. 20 del orden específico del pago autorizado a plazos del art. 66-A, fracción V. Revisa los requisitos de garantía y sus dispensas.
 - **Deducciones.** En el régimen aplicable, los recargos efectivamente pagados están exceptuados de la exclusión de accesorios del art. 28-I LISR. Para multas, revisar la exclusión de sanciones del art. 28-VI. Identificar por separado contribución, actualización, recargos y multa.

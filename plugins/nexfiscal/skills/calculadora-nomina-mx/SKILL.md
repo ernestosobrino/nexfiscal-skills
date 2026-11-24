@@ -82,7 +82,7 @@ Llama a `estado_suscripcion` antes del primer cálculo:
   los días transcurridos del mes de la baja — menciónalo en el reporte).
 - Fecha de pago si será distinta a la fecha de baja (define la UMA de las
   exenciones).
-- Área geográfica al terminar la relación (`zona_salario_minimo`) y, si procede, mínimo profesional acreditado. Si falta el dato, presenta el cálculo como condicionado.
+- Área geográfica al terminar la relación (`zona_salario_minimo`) y, si procede, mínimo profesional acreditado (`salario_minimo_profesional_diario`). Si trabajó en varias áreas, registra los mínimos aplicables en `minimos_diarios_areas_servicio` conforme al art. 486. Si falta el dato, presenta el cálculo como condicionado.
 
 ## Prima de antigüedad y exención de ISR
 
