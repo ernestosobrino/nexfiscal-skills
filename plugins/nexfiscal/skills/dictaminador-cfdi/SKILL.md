@@ -62,7 +62,7 @@ Obtén primero catálogos, compatibilidad y reglas del connector (para la fecha 
 1. **Extracción**: lee el XML (Comprobante, Emisor, Receptor, Conceptos,
    Impuestos, CfdiRelacionados, Complementos). XML mal formado o sin
    estructura de CFDI → informa de inmediato.
-2. **Estructura**: versión 4.0 y nodos obligatorios según el tipo (I/E/P).
+2. **Estructura**: versión 4.0 y nodos obligatorios según el tipo (I/E/P/N/T).
 3. **Catálogos**. Usa la fecha de emisión en las tres consultas de valores. Valida la clave en el intervalo correspondiente. Si el connector carece del catálogo o de la revisión histórica de la regla aplicable, registra el punto pendiente. Para ClaveProdServ y ClaveUnidad verifica el catálogo oficial cuando esté disponible. Indica qué evidencia sustenta la correspondencia con el bien o servicio.
 4. **Reglas de consistencia**. Aplica las reglas pertinentes al tipo y fecha. Valida UsoCFDI, régimen y persona del receptor con RC-009. Para el emisor usa RC-010 y `personas_por_regimen` de c_RegimenFiscal. Para ObjetoImp revisa cada concepto y sus impuestos siguiendo RC-011/012. Distingue tasa cero de exento, así como traslados de retenciones.
 5. **Datos de identificación**. Verifica la forma y, cuando dispongas del catálogo oficial c_CodigoPostal, la existencia del CP en la fecha correspondiente. Un CP de cinco dígitos sólo acredita formato. Para el domicilio de un RFC individual reporta por separado si se pudo contrastar con su constancia o padrón. En RFC genéricos compara el domicilio con LugarExpedicion.
@@ -137,7 +137,7 @@ NexFiscal.app | Dictaminador CFDI
 Valores y listas vigentes vía suscripción
 ───────────────────────────────
 Fecha del dictamen: [fecha]
-CFDI analizado: [UUID]   Tipo: [I/E/P]
+CFDI analizado: [UUID]   Tipo: [I/E/P/N/T]
 Emisor: [RFC — nombre]   Receptor: [RFC — nombre]
 
 I. DATOS GENERALES DEL COMPROBANTE
@@ -167,7 +167,7 @@ Folio: [meta.calculo_id]
 ║  NexFiscal.app                ║
 ║  Dictaminador CFDI            ║
 ╚═══════════════════════════════╝
-📋 [UUID corto] | [RFC emisor] → [RFC receptor] | [I/E/P] | $[total]
+📋 [UUID corto] | [RFC emisor] → [RFC receptor] | [I/E/P/N/T] | $[total]
 RESULTADO: ✅ Controles aplicados sin hallazgos / ⚠️ Con observaciones o verificaciones pendientes / ❌ Con errores
 Listas SAT: [hallazgos con corte, o "sin registros al corte"]
 Hallazgos: [lista con fundamento]
