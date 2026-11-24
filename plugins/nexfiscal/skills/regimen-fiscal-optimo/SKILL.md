@@ -69,12 +69,14 @@ Mínimos:
 
 Mejoran mucho la recomendación (pregunta antes de llamar):
 3. **Gastos deducibles anuales** (monto o % del ingreso → conviértelo a
-   monto). Sin este dato el backend compara con 0 y lo advierte.
-4. ¿Es **socio o accionista de una PM**? (`es_socio_de_pm` — excluye RESICO)
+   monto). Si se desconocen, marca el escenario sin gastos como supuesto y deja pendiente la recomendación.
+4. ¿Es **socio o accionista de una PM**? (`es_socio_de_pm`). Si es socio, verifica el supuesto y las excepciones de la regla 3.13.9 RMF del ejercicio, incluidos sus requisitos.
 5. ¿Factura a **partes relacionadas**? (`factura_a_partes_relacionadas`)
 6. ¿Las utilidades se **distribuyen o se reinvierten**? (`dividendos`)
 7. Solo arrendamiento: **predial anual** (`predial_anual`).
-8. ¿Persona física, moral o evaluar `ambos`? (`tipo_persona`)
+8. ¿Persona física, moral o evaluar `ambos`? (`tipo_persona`). Para PM confirma residencia, socios exclusivamente personas físicas, ingresos del ejercicio anterior o proyección al inicio y exclusiones del art. 206 LISR. Para quienes cumplen todos los requisitos, RESICO PM es obligatorio. Mantén fuera del ranking las opciones con elegibilidad pendiente.
+9. Para plataformas pregunta ejercicio, tipo de actividad, ingresos previos y demás fuentes, y si ejerció la opción de pagos definitivos del art. 113-B. Identifica por separado la retención y su carácter provisional o definitivo. Para enajenación/servicios toma la tasa del ejercicio del connector.
+10. Para RESICO PF distingue la determinación anual del art. 113-F de la opción de considerar definitivos los pagos mensuales y prescindir de la anual conforme a la RMF del ejercicio. Presenta los costos comerciales como estimaciones condicionadas a las obligaciones efectivas.
 
 ## Cómo presentar el comparativo
 
@@ -92,7 +94,7 @@ ingreso, notas) más `ranking` y `alertas`. Con eso:
 4. Muestra **todas las alertas** (riesgo de tope RESICO, umbral PF→PM,
    gastos altos) y **todas las advertencias** (qué queda fuera del
    comparativo y por qué).
-5. Cierra con la **recomendación razonada**: el ganador numérico + los
+5. Si la elegibilidad y entradas se comprobaron, explica el resultado numérico + los
    factores cualitativos que los números no capturan (separación
    patrimonial, credibilidad ante clientes/bancos, socios actuales o
    futuros, tolerancia administrativa, riesgo de crecer sobre el tope).
@@ -132,11 +134,10 @@ Toda falla llega como `{"error": {"codigo", "mensaje", "detalle"}}`:
 
 El comparativo numérico cubre: **RESICO PF, Actividad Empresarial y
 Profesional, arrendamiento (deducción ciega vs gastos reales), plataformas
-tecnológicas (retención definitiva), PM régimen general y RESICO PM**;
+tecnológicas (retención y opción definitiva cuando proceda), PM régimen general y RESICO PM**;
 Sociedad Civil se presenta cualitativamente. Es una **aproximación anual**:
 no modela pagos provisionales, coeficiente de utilidad ni flujo mensual, y
-deja fuera IMSS/ISN/nómina e IVA (no varían por régimen — el costo laboral
-se cotiza con `calcular_nomina`). AGAPES, coordinados y Título III se
+deja fuera IMSS/ISN/nómina e IVA. El tratamiento del IVA depende de la actividad y las circunstancias. Cotiza el costo laboral con `calcular_nomina`. AGAPES, coordinados y Título III se
 comentan solo cualitativamente. La decisión final de cambio de régimen es
 del contribuyente con su contador.
 

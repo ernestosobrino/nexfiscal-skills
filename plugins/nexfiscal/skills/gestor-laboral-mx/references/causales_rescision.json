@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "ultima_actualizacion": "2026-03-28",
+  "ultima_actualizacion": "2026-11-23",
   "fuente": "LFT Art. 47 y 51",
 
   "rescision_sin_responsabilidad_patron": {
@@ -21,14 +21,15 @@
       {"fraccion": "XII", "causal": "Negarse a adoptar las medidas preventivas o seguir los procedimientos para evitar accidentes o enfermedades."},
       {"fraccion": "XIII", "causal": "Concurrir a las labores en estado de embriaguez o bajo la influencia de algún narcótico o droga enervante, salvo prescripción médica (debe avisar antes de iniciar labores)."},
       {"fraccion": "XIV", "causal": "La sentencia ejecutoriada que imponga al trabajador una pena de prisión que le impida el cumplimiento de la relación de trabajo."},
-      {"fraccion": "XIV Bis", "causal": "La falta de documentos que exijan las leyes y reglamentos necesarios para la prestación del servicio, cuando sea imputable al trabajador."},
+      {"fraccion": "XIV Bis", "causal": "La falta de documentos que exijan las leyes y reglamentos necesarios para la prestación del servicio, cuando sea imputable al trabajador y exceda el periodo del art. 43-IV."},
       {"fraccion": "XV", "causal": "Las análogas a las anteriores, de igual manera graves y de consecuencias semejantes en lo que al trabajo se refiere."}
     ],
     "procedimiento_aviso": {
       "obligacion": "El patrón DEBE dar aviso escrito al trabajador indicando la conducta que motiva la rescisión y la fecha en que ocurrió",
-      "negativa_recibir": "Si el trabajador se niega a recibir el aviso, el patrón debe hacerlo del conocimiento del Centro de Conciliación competente dentro de los 5 DÍAS HÁBILES siguientes, proporcionando domicilio del trabajador",
-      "consecuencia_falta_aviso": "LA FALTA DE AVISO AL TRABAJADOR O AL CENTRO DE CONCILIACIÓN, POR SÍ SOLA, BASTARÁ PARA CONSIDERAR QUE EL DESPIDO FUE INJUSTIFICADO",
-      "fundamento": "Art. 47 último párrafo LFT",
+      "notificacion": "Entregar personalmente al trabajador al momento del despido o comunicar el aviso al Tribunal competente dentro de los cinco días hábiles siguientes, proporcionar al Tribunal el último domicilio registrado del trabajador y pedir notificación personal.",
+      "consecuencia_falta_aviso": "La falta de aviso genera presunción de separación injustificada, salvo prueba en contrario.",
+      "acciones_por_despido": "La prescripción de las acciones derivadas del despido comienza al recibir personalmente el trabajador el aviso.",
+      "fundamento": "Art. 47, párrafos finales, LFT",
       "prescripcion": "El patrón debe ejercer la rescisión dentro de un MES a partir de que tenga conocimiento de la causa (Art. 517 Fracc. I LFT)"
     }
   },
@@ -48,7 +49,7 @@
       {"fraccion": "IX", "causal": "Exigir al trabajador actos, conductas o comportamientos que menoscaben o atenten contra su dignidad."},
       {"fraccion": "X", "causal": "Las análogas a las anteriores de igual manera graves y de consecuencias semejantes."}
     ],
-    "consecuencia": "El trabajador tiene derecho a indemnización constitucional (3 meses), 20 días por año, prima de antigüedad y demás prestaciones de finiquito",
-    "prescripcion": "El trabajador debe ejercer la rescisión dentro de un MES a partir de que tenga conocimiento de la causa"
+    "consecuencia": "Indemnización según el tipo de relación y el art. 50 por remisión del 52, prima de antigüedad conforme al art. 162 y prestaciones devengadas.",
+    "prescripcion": "Art. 52: el trabajador puede separarse dentro de los treinta días siguientes a la causa. Revisar además la prescripción de acciones conforme al art. 517-II."
   }
 }

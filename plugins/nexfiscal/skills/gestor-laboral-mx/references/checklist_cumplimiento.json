@@ -47,7 +47,7 @@
     "documentos_corporativos_laborales": {
       "prioridad": "Media",
       "items": [
-        {"obligacion": "Reglamento Interior de Trabajo registrado ante Centro de Conciliación", "fundamento": "Art. 422-425 LFT", "consecuencia_incumplimiento": "No puede invocarse para sancionar al trabajador."},
+        {"obligacion": "Reglamento Interior de Trabajo registrado ante Centro Federal de Conciliación y Registro Laboral", "fundamento": "Art. 422-425 LFT", "consecuencia_incumplimiento": "No puede invocarse para sancionar al trabajador."},
         {"obligacion": "Tabla de antigüedades", "fundamento": "Art. 158 LFT", "consecuencia_incumplimiento": "Conflicto en preferencia de ascensos."},
         {"obligacion": "Aviso de funcionamiento ante STPS (según actividad)", "fundamento": "Reglamento Federal de SST", "consecuencia_incumplimiento": "Multa."}
       ]

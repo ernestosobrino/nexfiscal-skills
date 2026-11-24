@@ -212,11 +212,9 @@ Pide solo lo que falte, y acepta que el usuario suba el PDF:
 
 ## Para qué sirve el resultado
 
-El flujo del despacho es: el IMSS propone (EMA/EBA), el despacho determina
-(SUA), y se paga (SIPARE). **Si la conciliación arroja diferencias, el usuario
-tiene que generar un SIPARE nuevo desde el portal.** Dilo cuando corresponda:
-es la acción concreta que sigue a tu reporte, y el importe que le das es el que
-va a necesitar.
+Identifica qué ramos y días aporta cada fuente. Para enero–febrero, verifica que el cálculo distinga las vigencias de enero y febrero y los días efectivamente cotizados en cada mes. Si un dato parcial impide separar periodos, solicita el desglose. Resume diferencias sólo sobre los componentes comparables. Indica los omitidos por separado y evita dar por conciliado todo el bimestre si únicamente se comparó retiro.
+
+Ante una diferencia, verifica SUA, movimientos, pagos previos y la determinación procedente antes de indicar una aclaración, corrección o nueva línea de captura. Una diferencia de cálculo por sí sola no acredita un saldo a favor ni un crédito fiscal exigible.
 
 ## Cómo presentar el resultado
 
@@ -225,9 +223,7 @@ va a necesitar.
 2. **Los hallazgos primero**, ordenados por importe, cada uno con su causa en
    español llano, su fundamento y los trabajadores afectados. Cuando venga
    `folios_de_incapacidad`, **cita el folio**: es lo que se presenta.
-3. **Distingue el sentido.** `cobrado_de_mas` es un saldo a favor del patrón;
-   `cobrado_de_menos` es un faltante que genera crédito fiscal en su contra y
-   conviene enterar. Las dos direcciones importan.
+3. **Indica el sentido** de la diferencia entre las dos fuentes identificadas y las verificaciones necesarias para determinar si hay un pago omitido o en exceso.
 4. **El detalle por trabajador**, en tabla, solo si lo pide o si hay pocos.
 5. **Muestra todas las `advertencias`, íntegras.** Ahí viaja lo que el
    contador tiene que saber antes de actuar: cuántos trabajadores se quedaron

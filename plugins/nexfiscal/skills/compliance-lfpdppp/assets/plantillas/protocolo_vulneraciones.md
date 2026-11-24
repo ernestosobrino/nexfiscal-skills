@@ -113,7 +113,7 @@ Determinar con precisión:
 
 **Determinación de afectación significativa:**
 
-Se considerará afectación significativa cuando concurra al menos uno de los siguientes:
+Valore y documente el posible impacto significativo en los derechos patrimoniales o morales de los titulares a partir de los siguientes indicios. Inicie la notificación que proceda de inmediato al confirmar la vulneración y comenzar la revisión de su alcance, sin esperar a completar esta evaluación interna.
 
 - Datos sensibles comprometidos
 - Datos financieros/patrimoniales que permitan fraude o suplantación

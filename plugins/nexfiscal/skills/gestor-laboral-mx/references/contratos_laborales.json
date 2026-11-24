@@ -40,7 +40,7 @@
       "causas_validas": [
         "Cuando lo exija la naturaleza del trabajo que se va a prestar",
         "Cuando tenga por objeto sustituir temporalmente a otro trabajador",
-        "En los demás casos previstos por la LFT (explotación de minas)"
+        "En los demás casos previstos por la LFT (supuestos específicos de minas del art. 38)"
       ],
       "clausulas_especificas": [
         "Causa EXPRESA que justifica la temporalidad",
@@ -63,7 +63,7 @@
     "periodo_prueba": {
       "nombre": "Período de prueba",
       "fundamento": "Art. 39-A LFT",
-      "duracion_maxima": "30 días. 180 días para puestos de dirección, gerenciales o de administración",
+      "duracion_maxima": "30 días. hasta 180 días para dirección, gerencia, administración general o labores técnicas o profesionales especializadas. Sólo en relaciones indeterminadas o de más de 180 días",
       "clausulas_especificas": [
         "Que se trata de período de prueba (expresamente)",
         "Duración del período",
@@ -75,13 +75,13 @@
         "No puede aplicarse simultáneamente con capacitación inicial",
         "No puede usarse en períodos sucesivos",
         "No puede aplicarse más de una vez al mismo trabajador para el mismo puesto",
-        "Al término, si no se acredita aptitud, termina SIN responsabilidad"
+        "Valorar los requisitos del puesto y la opinión de la Comisión Mixta antes de resolver conforme al art. 39-A"
       ]
     },
     "capacitacion_inicial": {
       "nombre": "Capacitación inicial",
       "fundamento": "Art. 39-B LFT",
-      "duracion_maxima": "3 meses. 6 meses para puestos de dirección, gerenciales o de administración",
+      "duracion_maxima": "3 meses. hasta 6 meses para dirección, gerencia, administración general o labores técnicas o profesionales especializadas",
       "clausulas_especificas": [
         "Que se trata de capacitación inicial (expresamente)",
         "Habilidades o conocimientos a adquirir",
@@ -103,7 +103,7 @@
     "teletrabajo": {
       "nombre": "Teletrabajo",
       "fundamento": "Art. 330-A a 330-K LFT, NOM-037-STPS-2023",
-      "condicion": "Cuando el 40% o más del tiempo se labore fuera del centro de trabajo usando TICs",
+      "condicion": "Cuando más del 40% del tiempo se labore fuera del centro de trabajo usando TICs",
       "clausulas_especificas": [
         "Naturaleza del teletrabajo (100% remoto o híbrido)",
         "Lugar(es) desde donde se realizará el trabajo",

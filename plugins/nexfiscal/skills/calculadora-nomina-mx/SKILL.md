@@ -67,56 +67,26 @@ Llama a `estado_suscripcion` antes del primer cálculo:
 - **Estado (clave del catálogo, p. ej. QROO, CDMX, JAL)**: necesario para el
   ISN del costo patronal. Si el usuario no lo da, el cálculo procede pero el
   ISN llega como "no calculado" — explícalo y ofrece la lista si lo pide.
-- Clase de riesgo IMSS (I-V; II si no la conoce) o la prima declarada exacta.
-- Si el trabajador está en la Zona Libre de la Frontera Norte.
+- Para ISN identifica entidad, periodo y si la base mensual del patrón corresponde sólo al trabajador. En SIN y QRO pide `base_gravada_mensual_patron` y `base_corresponde_solo_trabajador`. En QRO confirma `deduccion_mensual_disponible_qro`. Para TAB/YUC pregunta si aplica `ente_publico_tasa_especial`. Cuando el impuesto o su distribución individual queden pendientes, identifica el costo como parcial y presenta el motivo.
+- Pide la prima declarada de riesgos de trabajo o la clase I–V si corresponde usar prima media. Si se desconoce, presenta cualquier escenario como estimación y deja la prima por confirmar.
+- Verifica el área del salario mínimo y el salario diario. Si el trabajador percibe como cuota diaria el salario mínimo, el art. 36 LSS pone a cargo del patrón la cuota obrera. Muestra por separado la cuota calculada, lo que absorbe el patrón y lo descontado al trabajador.
 - `fecha_calculo` solo para cálculos retroactivos o de otra fecha.
 
 ### Para finiquito (`calcular_finiquito`)
 - Fecha de ingreso y fecha de baja.
 - Salario bruto y unidad.
 - Motivo: `renuncia`, `despido_justificado` o `despido_injustificado`.
-- Días de vacaciones ya disfrutados del periodo.
+- Días de vacaciones disfrutados en el ciclo de aniversario vigente y saldo anterior (`dias_vacaciones_pendientes_anteriores`). Confirma ambos antes de presentar el finiquito definitivo. El aguinaldo sigue el año calendario.
 - Aguinaldo y prima vacacional (de ley o superiores).
 - Días pendientes de pago, si el usuario los conoce (si no, el backend usa
   los días transcurridos del mes de la baja — menciónalo en el reporte).
 - Fecha de pago si será distinta a la fecha de baja (define la UMA de las
   exenciones).
-- **Área geográfica del salario mínimo** (`zona_salario_minimo`): `general` o
-  `frontera_norte`. **Pregúntala siempre que aplique prima de antigüedad**: el
-  Art. 486 LFT topa contra el salario mínimo *del área geográfica*, y en
-  frontera norte el tope es $881.74 contra $630.08. Si no la das, se asume
-  `general` — dilo en el reporte.
-- Criterio del tope (`base_prima_antiguedad`): **no lo preguntes de entrada**.
-  El default sigue el texto vigente de la ley; ofrécelo solo si el usuario
-  cuestiona el monto de la prima o pide la lectura de UMA.
+- Área geográfica al terminar la relación (`zona_salario_minimo`) y, si procede, mínimo profesional acreditado. Si falta el dato, presenta el cálculo como condicionado.
 
-## El tope de la prima de antigüedad: criterio del usuario, no tuyo
+## Prima de antigüedad y exención de ISR
 
-El Art. 162 fracc. II LFT remite al **Art. 486** para topar el salario de la
-prima de antigüedad al **doble**. Contra qué se topa está en disputa:
-
-| Criterio | Se apoya en | Tope diario 2026 |
-|---|---|---|
-| `salario_minimo` *(default)* | El **texto vigente** del Art. 486, que dice "doble del salario mínimo del área geográfica" y **no se reforma desde el DOF 21-01-1988** | $630.08 general |
-| `uma` | Los transitorios de la desindexación (DOF 27-01-2016), leyendo ese tope como ajeno a la naturaleza del salario mínimo | $234.62 |
-
-La diferencia **no es menor**: en un finiquito de 20 años con sueldo de
-$30,000 son $151,219 contra $56,309.
-
-**Qué haces:**
-
-1. El default sigue el texto vigente de la ley. No lo cambies por tu cuenta.
-2. La respuesta **siempre trae los dos importes** en
-   `prima_antiguedad.criterio_del_tope`. Cuando el tope muerda, el connector
-   además manda una advertencia: **preséntala**, no la escondas.
-3. Di cuál se aplicó y cuánto sería con el otro, con su fundamento. **La
-   elección es del contador**, es su criterio profesional y su
-   responsabilidad. Para cambiarlo se manda `base_prima_antiguedad`.
-4. Pregunta también la **zona**: el Art. 486 habla del salario mínimo del área
-   geográfica. Con `frontera_norte` el tope es $881.74, no $630.08.
-
-Nunca presentes uno de los dos como "el correcto". Preséntalos como lo que
-son: dos lecturas, una de las cuales sigue la letra del artículo.
+Para la prestación laboral utiliza el salario al terminar la relación y los límites de los arts. 162, 485 y 486 LFT. Comprueba si procede el mínimo profesional. Usa el salario mínimo aplicable para el piso y su doble para el tope. Si el connector devuelve una simulación con UMA, identifícala como ilustrativa y conserva el importe laboral en la propuesta de pago. Para la exención de ISR aplica por separado el art. 93-XIII LISR y la UMA que corresponda. Cita el criterio y la vigencia utilizados. [Tesis 2028637](https://sjfsemanal.scjn.gob.mx/detalle/tesis/2028637) · [Jurisprudencia 200524](https://sjf2.scjn.gob.mx/detalle/tesis/200524)
 
 ## Manejo de errores del connector
 
@@ -179,7 +149,7 @@ ADVERTENCIAS
 [cada entrada de advertencias, íntegra. NUNCA las omitas ni las
  resumas: ahí viaja lo que el contador tiene que decidir antes de
  pagar — por ejemplo, que el tope del Art. 486 cambia la prima de
- antigüedad según el criterio, o que un despido injustificado
+ antigüedad según el salario mínimo aplicable, o que un despido injustificado
  además causa liquidación. Si la respuesta trae advertencias y tu
  reporte no las muestra, el reporte está incompleto]
 

@@ -84,11 +84,11 @@ Lee `references/contratos_laborales.json` para requisitos por tipo.
 **Por tiempo indeterminado (Art. 35 LFT)**
 - El más común y la REGLA GENERAL
 - Si no se especifica tipo, se presume indeterminado
-- Contenido mínimo obligatorio: Art. 25 LFT (16 fracciones)
+- Contenido mínimo obligatorio: Art. 25 LFT (fracciones I a X)
 
 **Por tiempo determinado (Art. 37 LFT)**
 - Solo válido cuando: sustituye temporalmente a otro trabajador, la naturaleza
-  del trabajo lo exija, o se explote una mina
+  del trabajo lo exija, o se actualice otro supuesto expresamente previsto en la LFT (arts. 37 y 38)
 - SIEMPRE debe expresar la causa que lo justifica
 - Si no hay causa válida, se considera indeterminado
 
@@ -98,17 +98,17 @@ Lee `references/contratos_laborales.json` para requisitos por tipo.
 - Debe describirse la obra con precisión
 
 **Período de prueba (Art. 39-A LFT)**
-- Máximo 30 días, o 180 para puestos de dirección/administración
+- En relaciones indeterminadas o que excedan 180 días, hasta 30 días a prueba. Hasta 180 en puestos de dirección, gerenciales, administración general o labores técnicas o profesionales especializadas
 - Debe constar por escrito
-- Si al término no se acredita la aptitud, termina sin responsabilidad
+- Al término, documentar requisitos del puesto, evaluación y opinión de la Comisión Mixta que prevé el art. 39-A antes de resolver la terminación
 - El trabajador tiene TODAS las prestaciones durante la prueba
 - No puede aplicarse al mismo trabajador simultáneamente o sucesivamente
 - No puede aplicarse más de una vez al mismo trabajador
 
 **Capacitación inicial (Art. 39-B LFT)**
-- Máximo 3 meses, o 6 para puestos de dirección/administración
+- Hasta 3 meses, o hasta 6 en puestos de dirección, gerenciales, administración general o labores técnicas o profesionales especializadas
 - Para adquirir conocimientos o habilidades necesarios para el puesto
-- Si al término no acredita competencia, termina sin responsabilidad
+- Al término, valorar competencia, naturaleza del puesto y opinión de la Comisión Mixta conforme al art. 39-B
 - El trabajador tiene TODAS las prestaciones durante la capacitación
 
 **Por temporada (Art. 39-F LFT)**
@@ -116,7 +116,7 @@ Lee `references/contratos_laborales.json` para requisitos por tipo.
 - El trabajador tiene los mismos derechos proporcionales
 
 **Teletrabajo (Art. 330-A a 330-K LFT, NOM-037)**
-- Cuando el 40% o más del tiempo se labora fuera del centro de trabajo
+- Cuando más del 40% del tiempo se labora fuera del centro de trabajo
 - Obligaciones especiales del patrón: proporcionar equipo, pagar internet
   y parte proporcional de electricidad, respetar desconexión digital
 - Debe constar por escrito con cláusulas específicas de teletrabajo
@@ -132,8 +132,8 @@ Lee `references/contratos_laborales.json` para requisitos por tipo.
 6. Forma y monto del salario
 7. Día y lugar de pago
 8. Indicación de capacitación al trabajador
-9. Condiciones de descansos, vacaciones
-10. Otras condiciones (prestaciones, permisos, etc.)
+9. Descansos, vacaciones y demás condiciones convenidas
+10. Designación de beneficiarios en los supuestos de la fracción X, conforme al art. 501.
 
 ADVERTENCIA: La falta de contrato escrito NO libera al patrón de sus
 obligaciones. Se presume la relación laboral (Art. 21 LFT) y la falta
@@ -174,8 +174,7 @@ y patrón en el desarrollo de los trabajos de una empresa.
 
 ## MÓDULO 3: AVISOS DE RESCISIÓN
 
-**Esto es CRÍTICO — el aviso de rescisión tiene formalidades estrictas
-cuyo incumplimiento convierte un despido justificado en INJUSTIFICADO.**
+Documenta la causal, las fechas y la forma en que se notificó el aviso.
 
 ### Rescisión por causa imputable al trabajador (Art. 47 LFT)
 
@@ -185,22 +184,20 @@ Lee `references/causales_rescision.json` para el listado completo.
 Las más comunes:
 - Engaño con certificados o referencias falsos (Fracc. I)
 - Faltas de probidad u honradez (Fracc. II)
-- Violencia, injurias contra patrón o compañeros (Fracc. II)
+- Violencia o injurias contra el patrón (fracc. II), o contra compañeros si alteran la disciplina (fracc. III)
 - Daño intencional a bienes del patrón (Fracc. V)
-- Negligencia que ponga en peligro la seguridad (Fracc. VI)
+- Negligencia que sea causa única de daños materiales (fracc. VI), o imprudencia que comprometa la seguridad (fracc. VII)
 - Actos inmorales o acoso/hostigamiento sexual (Fracc. VIII)
 - Más de 3 faltas injustificadas en 30 días (Fracc. X)
 - Desobediencia sin causa justificada (Fracc. XI)
 - Presentarse en estado de embriaguez o bajo influencia de drogas (Fracc. XIII)
-- Sentencia por delito doloso contra el trabajador (Fracc. XIV)
+- Sentencia ejecutoriada que imponga al trabajador prisión y le impida cumplir la relación de trabajo (fracc. XIV)
 
-**Procedimiento del aviso de rescisión (Art. 47 último párrafo):**
+**Procedimiento del aviso de rescisión (art. 47 LFT)**
 
-1. Dar aviso ESCRITO al trabajador con fecha y causa(s) de la rescisión
-2. Si el trabajador se niega a recibirlo: depositar el aviso ante el
-   Centro de Conciliación dentro de los 5 DÍAS HÁBILES siguientes
-3. **LA FALTA DE AVISO POR SÍ SOLA DETERMINA QUE EL DESPIDO ES
-   INJUSTIFICADO** — sin importar que la causal sea real
+1. Indicar por escrito las conductas que motivan la rescisión y las fechas en que ocurrieron.
+2. Entregar el aviso personalmente al trabajador en el momento del despido, o comunicarlo al Tribunal competente dentro de los cinco días hábiles siguientes. En la vía judicial, proporcionar el último domicilio registrado del trabajador y solicitar notificación personal. Esta vía puede elegirse directamente.
+3. La falta de aviso genera una presunción de separación injustificada que admite prueba en contrario. La prescripción de las acciones derivadas del despido comienza cuando el trabajador recibe personalmente el aviso.
 
 El aviso debe contener:
 - Fecha del aviso
@@ -221,8 +218,7 @@ El trabajador puede rescindir sin responsabilidad cuando:
 - Peligro grave para la seguridad o salud del trabajador
 - Falta de probidad del patrón
 
-**Consecuencia:** El trabajador tiene derecho a LIQUIDACIÓN completa
-(indemnización constitucional + 20 días por año + prima antigüedad).
+El trabajador puede separarse dentro de los treinta días siguientes a la causa y reclamar las indemnizaciones aplicables según la duración y modalidad de la relación (arts. 50 y 52), las prestaciones devengadas y la prima conforme al art. 162.
 
 ---
 
@@ -257,13 +253,13 @@ como evidencia para un eventual procedimiento de rescisión.
 - No es obligatoria por ley, pero es práctica común
 
 ### Constancia laboral
-- Obligatoria si el trabajador la solicita (Art. 132 Fracc. VII LFT)
+- Obligatoria si el trabajador la solicita (Art. 132 fracc. VIII LFT)
 - Debe indicar: servicios prestados, duración, salario, puesto
 
 ### Convenio de terminación laboral
 - Acuerdo voluntario entre patrón y trabajador
-- DEBE ratificarse ante el Centro de Conciliación para tener validez plena
-- Sin ratificación, el trabajador puede impugnarlo
+- Documentar hechos y derechos y ratificar ante el Centro de Conciliación o el Tribunal competente (art. 33)
+- En convenios privados cabe reclamar la nulidad de las cláusulas de renuncia de derechos. Las demás conservan su validez
 - Debe detallar todos los conceptos pagados y que no hay adeudo pendiente
 - Fundamento: Art. 33 LFT
 
@@ -290,7 +286,7 @@ igualdad. Los montos de multas en pesos se consultan al connector.
 - Mecanismos de denuncia
 
 ### NOM-037-STPS-2023 — Teletrabajo
-**Obligatorio cuando el 40%+ del tiempo se labora fuera del centro de trabajo**
+**Obligatorio cuando más del 40% del tiempo se labora fuera del centro de trabajo**
 Lee `references/teletrabajo_nom037.json` para obligaciones.
 
 ### Protocolo contra violencia laboral y acoso sexual
@@ -366,14 +362,14 @@ Para consultas frecuentes, responder con:
 - Diurna: 8 hrs máximo (6:00-20:00)
 - Nocturna: 7 hrs máximo (20:00-6:00)
 - Mixta: 7.5 hrs máximo
-- Horas extra: máximo 3 diarias, 3 veces por semana
-- Horas extra se pagan al 200%. Si exceden 9 semanales: 300%
+- Desde mayo de 2026 aplica el decreto de reducción gradual. Máximos ordinarios semanales por año: 48 en 2026, 46 en 2027, 44 en 2028, 42 en 2029 y 40 a partir de 2030. Las jornadas diarias conservan los límites indicados arriba.
+- El tiempo extraordinario del art. 66 se paga al doble y tiene topes semanales de 9 horas en 2026 y 2027, 10 en 2028, 11 en 2029 y 12 a partir de 2030. Puede distribuirse hasta en cuatro horas diarias en un máximo de cuatro días. El exceso del art. 68 se paga al triple, con máximo de cuatro horas semanales adicionales y doce horas diarias totales. Para periodos anteriores al decreto usa el texto vigente en la fecha del trabajo. [Decreto y transitorios](https://dof.gob.mx/nota_detalle_popup.php?codigo=5786537)
 
 **Descansos (Art. 69-75 LFT):**
 - 1 día de descanso semanal obligatorio (con goce de salario)
 - Si trabaja en descanso: salario doble adicional
 - Prima dominical: 25% adicional si trabaja domingos (Art. 71 LFT)
-- Días de descanso obligatorio: Art. 74 LFT (7 días + 1 de diciembre c/6 años)
+- Días de descanso obligatorio según art. 74, incluida la transmisión del Poder Ejecutivo Federal el 1 de octubre de cada seis años y la jornada electoral cuando corresponda
 
 **Maternidad y paternidad:**
 - Maternidad: 6 semanas antes y 6 después del parto (Art. 170 LFT)
@@ -384,8 +380,8 @@ Para consultas frecuentes, responder con:
 **Incapacidades:**
 - Por enfermedad general: IMSS paga subsidio del 60% a partir del 4o día
 - Por riesgo de trabajo: IMSS paga 100% desde el 1er día
-- Maternidad: IMSS paga 100% durante las 12 semanas
-- El patrón no puede despedir durante incapacidad (hasta 52 semanas)
+- Maternidad: verificar requisitos para subsidio IMSS y obligación patronal en su caso (arts. 101–103 LSS)
+- Distingue la suspensión temporal por enfermedad o accidente no profesional (arts. 42-II y 43-I) del riesgo de trabajo. Una incapacidad no acredita por sí sola causal de rescisión. Verifica causa, fechas y protección aplicable.
 
 **Antigüedad y derechos:**
 - Comisión de antigüedad (Art. 158 LFT)
@@ -400,7 +396,7 @@ Este skill se basa en la LFT (federal) que aplica en toda la República.
 Sin embargo, los procedimientos ante centros de conciliación pueden
 variar por entidad federativa. Cuando el documento involucre
 procedimientos locales, incluir: "Verifique los requisitos específicos
-del Centro de Conciliación y Registro Laboral de su entidad."
+de la autoridad competente según la materia y el territorio."
 
 ## Archivos de referencia
 - `references/contratos_laborales.json` — Requisitos por tipo de contrato
