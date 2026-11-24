@@ -139,9 +139,17 @@ Lee `references/requisitos_formalizacion.json` para protocolización/RPPC.
 - Determinar aplicación de utilidades (distribución de dividendos)
 
 **Quórum y mayoría:**
-- SA: Primera convocatoria 50%+1 del capital. Segunda: cualquier porcentaje.
-  Resoluciones por mayoría simple de los presentes.
-- SRL: Mayoría del capital social. Art. 77 LGSM.
+- SA: Primera convocatoria **por lo menos la mitad del capital social**; las
+  resoluciones son válidas por mayoría de los votos presentes (Art. 189 LGSM).
+  Segunda convocatoria: cualquier número de acciones representadas (Art. 191).
+- SRL: resoluciones por mayoría de votos de los socios que representen **por lo
+  menos la mitad del capital social**, salvo que el contrato social exija una
+  mayoría más elevada; en segunda reunión, por mayoría de votos cualquiera que
+  sea la porción de capital representada (Art. 77 LGSM).
+
+> **No escribas "50% + 1".** La ley dice "por lo menos la mitad". Con dos socios
+> al 50/50 la diferencia decide si hay quórum: la mitad exacta lo cumple, el
+> "50% + 1" no. Nunca sustituyas el texto legal por una fórmula aritmética.
 
 **Formalización:** Solo anotación en libro de actas. NO requiere
 protocolización ni inscripción RPPC (salvo nombramientos de administrador
@@ -167,30 +175,54 @@ SÍ debe inscribirse en RPPC (Art. 21 Fracc. VII Código de Comercio).
 - Cualquier modificación al contrato social/estatutos
 
 **Quórum y mayoría:**
-- SA: Primera convocatoria 75% del capital. Segunda: 50%+1.
-  Resoluciones por mayoría del 50%+1 del capital total.
-- SRL: Mayoría del capital social, salvo que estatutos exijan más. Art. 77 LGSM.
+- SA: primera convocatoria, deben estar representadas **por lo menos las tres
+  cuartas partes del capital**, y las resoluciones se toman por el voto de las
+  acciones que representen **la mitad del capital social**, salvo que el
+  contrato social fije una mayoría más elevada (Art. 190 LGSM).
+- SA, segunda convocatoria: se resuelve **cualquiera que sea el número de
+  acciones representadas**, pero las decisiones se toman siempre por el voto
+  favorable de acciones que representen **por lo menos la mitad del capital
+  social** (Art. 191 LGSM). No existe un quórum reforzado en segunda
+  convocatoria: lo que no baja es el umbral de votación.
+- SRL — **modificación del contrato social**: salvo pacto en contrario, se
+  decide por la **mayoría de los socios que representen por lo menos las tres
+  cuartas partes del capital social**; y se requiere **unanimidad** cuando se
+  trate de cambio de objeto o de reglas que aumenten las obligaciones de los
+  socios (Art. 83 LGSM). Es una doble mayoría: de personas y de capital.
 
-**Formalización:** Requiere protocolización ante notario e inscripción en RPPC
-para todos los actos que modifiquen estatutos. Art. 194 LGSM.
+> **Art. 77 no rige la modificación de estatutos en la SRL.** El Art. 77 es la
+> regla general de resoluciones; el Art. 83 es la regla especial para modificar
+> el contrato social y pide tres cuartas partes del capital, no la mitad.
+>
+> **Excepción que sí va por mayoría de capital:** la cesión de partes sociales
+> y la admisión de nuevos socios se deciden con el consentimiento de los socios
+> que representen **la mayoría del capital social**, salvo que los estatutos
+> pidan una proporción mayor (Art. 65 LGSM). Es regla especial y prevalece
+> sobre el Art. 83 aunque el acto modifique la escritura.
+
+**Formalización en S.A.:** Las actas de las asambleas extraordinarias deben
+protocolizarse ante **fedatario público** —notario o corredor público— e
+inscribirse en el Registro Público de Comercio (Art. 194, tercer párrafo, LGSM).
+La ley dice "fedatario público", no sólo notario.
 
 ### CAPITAL SOCIAL — Aumento y Disminución
 
 **Capital FIJO:**
-- Aumento/disminución requiere asamblea EXTRAORDINARIA
+- Para una S.A., el aumento o disminución requiere asamblea extraordinaria. En S. de R.L., aplicar los arts. 78 y 83 al cambio de contrato social y el art. 72 al aumento.
 - Requiere modificación de estatutos
-- Requiere protocolización ante notario
+- Requiere protocolización ante fedatario público
 - Requiere inscripción en RPPC
 - Fundamento: Art. 182 Fracc. III LGSM
 
 **Capital VARIABLE:**
-- Aumento/disminución por simple asamblea ORDINARIA (o extraordinaria según estatutos)
-- Solo se anota en el libro de registro de variaciones de capital
-- NO requiere protocolización
-- NO requiere inscripción en RPPC
-- Fundamento: Art. 213-215 LGSM
+- Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.
 - El acta debe especificar que se trata de la parte VARIABLE del capital
-- En disminución variable: derecho de retiro de socios (Art. 213 LGSM)
+- En disminución variable: derecho de retiro de socios. El **Art. 220 LGSM** es
+  el que rige su ejercicio: el retiro parcial o total debe notificarse a la
+  sociedad **de manera fehaciente** y no surte efectos sino hasta el fin del
+  ejercicio en curso si se notifica antes del último trimestre, o hasta el fin
+  del ejercicio siguiente si se notifica después. El Art. 213 sólo define el
+  capital variable; no regula el retiro
 - Límite: el capital variable no puede reducirse a menos del capital fijo
 
 **El skill SIEMPRE debe preguntar:** ¿El aumento/disminución es del capital
@@ -202,44 +234,78 @@ el quórum, y los requisitos de formalización.
 **En SA de CV — Acciones:**
 - Libre transmisión salvo restricciones estatutarias
 - Se realiza por endoso del título accionario
-- Se anota en el libro de registro de acciones
+- Inscribir en el libro de registro de acciones y publicar aviso de la inscripción en el sistema electrónico de Economía (art. 129 LGSM)
 - NO requiere asamblea (salvo que estatutos lo exijan)
 - NO requiere protocolización ni RPPC
 - Si hay cláusula de preferencia/derecho del tanto: respetar procedimiento
 - Fundamento: Art. 111, 128, 130 LGSM
 
 **En SRL — Partes sociales:**
-- Requiere aprobación de asamblea de socios
-- Requiere modificación de estatutos (cambian los socios)
-- Requiere protocolización e inscripción en RPPC
-- Los socios tienen derecho de preferencia (Art. 66 LGSM)
-- Fundamento: Art. 65-66 LGSM
+- Documentar consentimiento conforme al art. 65 LGSM (mayoría del capital o la proporción estatutaria superior).
+- Si se autoriza la cesión a un extraño, los socios pueden adquirir en las mismas condiciones dentro de los 15 días contados desde la junta que la autorizó. Si concurren varios, participan en proporción a sus aportaciones (art. 66 LGSM).
+- Inscribir en el libro especial de socios y publicar el aviso en el sistema electrónico de Economía (art. 73 LGSM). Si se modifica el contrato social, formalizar la reforma ante fedatario y tramitar su inscripción.
 
 **En SC — Partes sociales:**
-- Requiere consentimiento de TODOS los socios (salvo pacto en contrario)
-- Fundamento: Art. 2705 Código Civil
+- Requiere consentimiento previo y unánime de los demás socios; sin él tampoco
+  pueden admitirse nuevos socios, salvo pacto en contrario en uno y otro caso
+- Fundamento: Código Civil **de la entidad federativa** que rija a
+  la sociedad (Art. 2705 CCF y sus correlativos). Ver la sección específica de
+  Sociedad Civil más abajo: la S.C. **no se rige por la LGSM** y **no se inscribe
+  en el Registro Público de Comercio**
 
 ### ADMISIÓN DE NUEVOS SOCIOS
 
 **En SA de CV:**
 - Si es por suscripción de nuevas acciones: requiere aumento de capital
 - Si es por compra de acciones existentes: solo endoso y registro
-- Derecho de preferencia de accionistas actuales (Art. 132 LGSM)
+- En suscripción de nuevas acciones opera la preferencia del art. 132 LGSM. En venta de acciones existentes revisar restricciones estatutarias.
 
 **En SRL:**
-- Requiere asamblea extraordinaria (modifica estatutos)
-- Consentimiento de socios que representen mayoría del capital
-- Requiere protocolización e inscripción RPPC
-- Art. 65 LGSM
+- En la S. de R.L., el art. 72 LGSM da a cada socio preferencia proporcional para suscribir las nuevas partes sociales en un aumento. El contrato social o el acuerdo de aumento puede suprimirla.
+- La admisión requiere el consentimiento del art. 65 LGSM. Inscribir en el libro especial de socios y publicar el aviso en el sistema electrónico de Economía (art. 73 LGSM). Si se modifica el contrato social, formalizar la reforma ante fedatario y tramitar su inscripción.
 
 ### EXCLUSIÓN DE SOCIOS
 
 **En SRL:**
 - Causales: incumplimiento de obligaciones, comisión de actos fraudulentos,
-  inhabilitación para ejercer comercio
+  uso indebido de la firma o capital social, o infracción de la ley aplicable
 - Requiere resolución de asamblea
 - El socio excluido tiene derecho a cuota de liquidación
-- Art. 50 LGSM
+- Arts. 50 fracciones I a IV y 86 LGSM
+
+### SOCIEDAD CIVIL (S.C.) — reglas propias, no LGSM
+
+**La S.C. no es una sociedad mercantil.** No le aplican la LGSM ni sus quórums,
+ni el Registro Público de Comercio, ni el sistema electrónico de publicaciones
+de la Secretaría de Economía. Antes de redactar cualquier documento de una S.C.,
+pregunta **en qué entidad federativa se constituyó**.
+
+- **Ley aplicable:** el **Código Civil de la entidad federativa** correspondiente.
+  El Código Civil Federal sólo rige en materia federal; la materia civil es
+  local, y los códigos estatales difieren en numeración y en contenido. Cita el
+  artículo federal **y** su correlativo estatal, o pide confirmar el estatal
+- **Registro:** el contrato de sociedad se inscribe en el **Registro de
+  Sociedades Civiles** para que produzca efectos contra tercero (Art. 2694 CCF),
+  **no en el RPPC**. La disolución también debe constar en ese registro para
+  surtir efectos frente a terceros (Art. 2720 CCF)
+- **Modificación del contrato social:** requiere **consentimiento unánime** de
+  los socios (Art. 2698 CCF). El precepto no admite pacto en contrario
+- **Demás asuntos:** las facultades no concedidas a los administradores las
+  ejercen todos los socios y se resuelven **por mayoría de votos computada por
+  cantidades**; pero cuando una sola persona represente el mayor interés y la
+  sociedad tenga más de tres socios, se necesita además el voto de por lo menos
+  la tercera parte de los socios (Art. 2713 CCF)
+- **Cesión de derechos y admisión de socios:** consentimiento previo y unánime,
+  salvo pacto en contrario (Art. 2705 CCF)
+- **Forma:** el contrato debe constar por escrito, y en escritura pública cuando
+  algún socio transfiera a la sociedad bienes cuya enajenación la requiera
+  (Art. 2690 CCF)
+- **Excepción:** las sociedades de naturaleza civil que **tomen la forma** de una
+  sociedad mercantil quedan sujetas al Código de Comercio (Art. 2695 CCF)
+
+> No apliques a una S.C. el quórum del Art. 189 ni el del Art. 190 LGSM, ni
+> le pidas inscripción en el RPPC, ni publicación en el sistema electrónico de
+> la Secretaría de Economía. Son figuras de sociedades mercantiles.
 
 ### PODERES
 
@@ -278,16 +344,28 @@ Lee `references/formulas_poderes.json` para las fórmulas legales.
 
 ### FUSIÓN (Art. 222-226 LGSM)
 - Acuerdo de asamblea extraordinaria de CADA sociedad
-- Publicación en el Diario Oficial y periódico del domicilio (3 meses)
-- Balance general de cada sociedad
-- Derecho de oposición de acreedores
+- Inscripción de los acuerdos en el Registro Público de Comercio y **publicación
+  en el sistema electrónico de la Secretaría de Economía** (Art. 223 LGSM,
+  reformado DOF 13-06-2014). Cada sociedad publica además su último balance y,
+  las que dejen de existir, el sistema establecido para extinguir su pasivo
+- La fusión **no surte efecto sino tres meses después de la inscripción**; el
+  plazo corre desde la inscripción, no desde la publicación (Art. 224 LGSM)
+- Durante esos tres meses cualquier acreedor puede oponerse judicialmente en la
+  vía sumaria, y la fusión se suspende hasta que cause ejecutoria la sentencia
+  que declare infundada la oposición
 - Protocolización e inscripción RPPC obligatorias
 
 ### ESCISIÓN (Art. 228 Bis LGSM)
-- Acuerdo de asamblea extraordinaria
-- Balance, estado de resultados, proyecto de escisión
-- Publicación (45 días naturales)
-- Protocolización e inscripción RPPC obligatorias
+- Sólo puede acordarse por la **mayoría exigida para modificar el contrato
+  social** (Art. 228 Bis fracc. I). En una SRL eso remite al Art. 83, no al 77
+- Acciones o partes sociales totalmente pagadas (fracc. II)
+- Estados financieros dictaminados por auditor externo y proyecto de estatutos
+  de las escindidas (fracc. IV)
+- Protocolización ante fedatario público, inscripción en el RPPC y **publicación
+  de un extracto de la resolución en el sistema electrónico de la Secretaría de
+  Economía**, indicando que el texto completo está a disposición de socios y
+  acreedores en el domicilio social durante **45 días naturales contados a partir
+  de que se hubieren efectuado la inscripción y la publicación** (fracc. V)
 
 ### TRANSFORMACIÓN (Art. 227-228 LGSM)
 - Asamblea extraordinaria
@@ -304,9 +382,22 @@ Lee `references/formulas_poderes.json` para las fórmulas legales.
 
 ### SOCIEDAD POR ACCIONES SIMPLIFICADA (SAS)
 - Constitución por medios electrónicos (portal de Economía)
-- Un solo accionista posible
-- Tope de ingresos: $5,000,000 anuales
-- Régimen simplificado de administración
+- Se constituye con **una o más personas físicas**; un solo accionista es posible
+- **Restricción de control:** esas personas físicas no pueden ser simultáneamente
+  accionistas de otra sociedad mercantil de las fracciones I a VII del Art. 1o
+  LGSM si su participación les permite tener el control de esa sociedad o de su
+  administración (Art. 260, primer párrafo)
+- **Tope de ingresos totales anuales: VALOR QUE CADUCA.** El monto **se actualiza
+  el 1 de enero de cada año** y la Secretaría de Economía publica el factor en el
+  DOF cada diciembre (Art. 260, segundo párrafo). Al corte de este documento el
+  monto vigente es **$7,678,849.94**, actualizado por Acuerdo DOF 26-12-2025.
+  **Nunca cites de memoria la cifra de $5,000,000** —es el monto original de 2016—
+  ni des por vigente la cifra de arriba sin confirmar el último Acuerdo publicado
+  para el ejercicio de que se trate. Si no puedes confirmarla, escribe "[tope
+  vigente de ingresos de la SAS conforme al último Acuerdo publicado en el DOF]"
+- Rebasar el tope obliga a transformarse en otro régimen societario; si los
+  accionistas no lo hacen, responden frente a terceros de forma subsidiaria,
+  solidaria e ilimitada (Art. 260, párrafos segundo y tercero)
 - Art. 260-273 LGSM
 
 ## Sección "Pasos Siguientes"
@@ -319,13 +410,24 @@ PASOS SIGUIENTES
 ═══════════════════════════════════════════════════════════════
 
 □ Anotar en libro de actas ..................... [SÍ/NO]
+□ Anotar RFC de los socios/accionistas que
+  concurrieron, en el acta y en el libro ...... [SÍ/NO]
 □ Anotar en libro de registro de acciones ..... [SÍ/NO]
 □ Anotar en libro de variaciones de capital ... [SÍ/NO]
-□ Protocolizar ante Notario Público ........... [SÍ/NO]
+□ Protocolizar ante fedatario público ......... [SÍ/NO]
 □ Inscribir en RPPC ........................... [SÍ/NO]
-□ Publicar en Diario Oficial / periódico ...... [SÍ/NO]
-□ Avisar al SAT ............................... [SÍ/NO]
+  (S.C.: Registro de Sociedades Civiles)
+□ Publicar en el sistema electrónico de la
+  Secretaría de Economía (PSM) ................ [SÍ/NO]
+□ Aviso de actualización de socios o
+  accionistas ante el SAT ..................... [SÍ/NO]
+□ Actualizar información de beneficiario
+  controlador en la contabilidad .............. [SÍ/NO]
+□ Avisar al SAT (otros avisos) ................ [SÍ/NO]
 □ Actualizar Constancia de Situación Fiscal ... [SÍ/NO]
+□ Determinar y enterar ISR corporativo, si el
+  acto distribuye utilidades o reembolsa
+  capital ..................................... [SÍ/NO]
 
 Fundamento legal: [Artículos aplicables]
 Plazo recomendado: [Plazo para formalizar]
@@ -337,6 +439,65 @@ NOTA: [Consecuencias de no formalizar si aplica]
 Lee `references/requisitos_formalizacion.json` para determinar correctamente
 qué pasos aplican a cada tipo de acto corporativo.
 
+## Publicaciones societarias: sistema electrónico, no Diario Oficial
+
+**Desde la reforma publicada en el DOF el 13 de junio de 2014**, las
+publicaciones que deban hacerse conforme a las leyes mercantiles se realizan a
+través del **sistema electrónico que establece la Secretaría de Economía**
+—conocido como PSM, Publicaciones de Sociedades Mercantiles— y surten efectos a
+partir del día siguiente de su publicación (**Art. 50 Bis del Código de
+Comercio**).
+
+**Nunca remitas al Diario Oficial de la Federación ni al periódico oficial o de
+mayor circulación del domicilio social** para estos actos. Casos concretos:
+
+| Acto | Fundamento | Dónde se publica |
+|---|---|---|
+| Convocatoria a asamblea general | Art. 186 LGSM | sistema electrónico de la SE |
+| Reducción de capital con reembolso o liberación de exhibiciones | Art. 9o LGSM | sistema electrónico de la SE |
+| Acuerdos de fusión y último balance | Art. 223 LGSM | sistema electrónico de la SE |
+| Extracto de la resolución de escisión | Art. 228 Bis fracc. V LGSM | sistema electrónico de la SE |
+| Balance final de liquidación | Art. 247 LGSM | sistema electrónico de la SE |
+
+Plazos de oposición que suelen confundirse:
+
+- **Reducción de capital:** los acreedores pueden oponerse desde que la sociedad
+  toma la decisión y **hasta cinco días después de la última publicación**
+  (Art. 9o LGSM).
+- **Fusión:** surte efecto **tres meses después de la inscripción** en el RPPC;
+  la oposición corre en ese plazo (Art. 224 LGSM).
+- **Escisión:** **45 días naturales** contados a partir de que se hubieren
+  efectuado la inscripción y la publicación (Art. 228 Bis fracc. V LGSM).
+
+La S.C. queda fuera de este apartado: no publica en el sistema electrónico.
+
+## Efectos fiscales de los actos corporativos
+
+Un acta correcta en lo societario puede dejar una obligación fiscal abierta.
+Cuando el documento caiga en estos supuestos, señálalos en "Pasos Siguientes".
+No calcules el impuesto ni afirmes su monto: identifica la obligación y remite
+al cálculo profesional.
+
+- **RFC en el acta y en el libro de socios:** debe anotarse en el libro de socios
+  y accionistas la clave del RFC de cada socio o accionista y, **en cada acta de
+  asamblea, el RFC de quienes concurran** a ella (Art. 27, apartado B, fracc. V
+  del CFF). Incluye el campo en la lista de asistencia.
+- **Aviso de socios o accionistas.** Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Pedir participaciones y conservar acuse.
+- **Beneficiario controlador.** Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).
+- **Reembolso de capital.** Art. 78 LISR. Fracción I: calcular el excedente positivo del reembolso por acción sobre la CUCA por acción a la fecha del pago, multiplicado por las acciones reembolsadas. Sólo puede provenir de la CUFIN proporcional a esas acciones. Fracción II: comparar el capital contable del estado financiero aprobado para la reducción con la CUCA a la fecha de la reducción, limitar al importe de la reducción y restar la utilidad distribuida de la fracción I. Aplicar la CUFIN disponible sin duplicarla. Sobre la utilidad gravable sin CUFIN aplicar el factor 1.4286 y la tasa del art. 9. Conciliar los movimientos de CUCA y CUFIN y enterar conjuntamente ambos impuestos. Solicitar estado financiero aprobado, fechas, importe, participaciones y saldos actualizados antes de cuantificar.
+
+- **Distribución de dividendos:** la persona moral que distribuya dividendos o
+  utilidades calcula y entera el ISR correspondiente aplicando la tasa del
+  Art. 9 con el factor de 1.4286; **no se paga ese impuesto cuando los dividendos
+  provienen de la CUFIN** (Art. 10 LISR). Es pago definitivo, a más tardar el
+  día 17 del mes siguiente. Es distinto e independiente del 10% de ISR que se
+  retiene a las personas físicas (Art. 140 LISR).
+- **Liquidación:** aviso de inicio de liquidación y, al concluir, declaración
+  final del ejercicio de liquidación y cancelación del RFC.
+
+> Estos efectos no son opcionales por tratarse de "un acta". Un acta de
+> disminución de capital sin advertir el Art. 78 LISR deja al cliente expuesto.
+
 ## Archivos de referencia
 - `references/quorum_lgsm.json` — Quórum y mayorías por tipo de asamblea y sociedad
 - `references/requisitos_formalizacion.json` — Qué requiere protocolización, RPPC, publicación
@@ -347,6 +508,11 @@ qué pasos aplican a cada tipo de acto corporativo.
 Este skill se basa en legislación FEDERAL: LGSM, Código de Comercio, Código
 Civil Federal. Sin embargo, ciertos actos pueden verse afectados por
 legislación estatal (Código Civil estatal, Ley del Notariado estatal).
+
+- **Sociedad civil:** no es una excepción menor, es un cambio de ley aplicable.
+  La S.C. se rige por el **Código Civil de su entidad federativa** y se inscribe
+  en el **Registro de Sociedades Civiles**, no en el RPPC. Pregunta siempre la
+  entidad antes de redactar y cita el correlativo estatal.
 
 Cuando el documento involucre alguno de estos supuestos, SIEMPRE incluir
 la advertencia correspondiente:

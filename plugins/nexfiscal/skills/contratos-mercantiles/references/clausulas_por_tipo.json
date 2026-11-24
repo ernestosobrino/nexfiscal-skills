@@ -1,32 +1,79 @@
 {
-  "version": "1.0",
-  "ultima_actualizacion": "2026-09-11",
-  "fuente": "Código de Comercio, CC Federal, LGSM, LFT, LFPDPPP, Ley de Propiedad Industrial",
-
+  "version": "1.2",
+  "ultima_actualizacion": "2026-11-23",
+  "fuente": "Código de Comercio, CC Federal, LGSM, LFT, LFPDPPP (DOF 20-03-2025), LISR, LIVA y su Reglamento, CFF, Ley Federal de Protección a la Propiedad Industrial",
   "clausulas_universales": {
     "descripcion": "Cláusulas que deben estar en TODO contrato mercantil",
     "esenciales": [
-      {"nombre": "Objeto", "riesgo_omision": "Contrato inexistente o nulo por falta de objeto", "fundamento": "Art. 1794 CC"},
-      {"nombre": "Contraprestación y forma de pago", "riesgo_omision": "Controversia sobre montos y plazos"},
-      {"nombre": "Vigencia", "riesgo_omision": "Incertidumbre sobre duración de obligaciones"},
-      {"nombre": "Obligaciones de las partes", "riesgo_omision": "Ambigüedad sobre qué debe hacer cada parte"},
-      {"nombre": "Facturación y aspectos fiscales", "riesgo_omision": "No deducibilidad del gasto, problemas SAT"},
-      {"nombre": "Causales de rescisión", "riesgo_omision": "Imposibilidad de terminar ante incumplimiento"},
-      {"nombre": "Jurisdicción y legislación aplicable", "riesgo_omision": "Litigio en jurisdicción desfavorable"}
+      {
+        "nombre": "Objeto",
+        "riesgo_omision": "Contrato inexistente o nulo por falta de objeto",
+        "fundamento": "Art. 1794 CC"
+      },
+      {
+        "nombre": "Contraprestación y forma de pago",
+        "riesgo_omision": "Controversia sobre montos y plazos"
+      },
+      {
+        "nombre": "Vigencia",
+        "riesgo_omision": "Incertidumbre sobre duración de obligaciones"
+      },
+      {
+        "nombre": "Obligaciones de las partes",
+        "riesgo_omision": "Ambigüedad sobre qué debe hacer cada parte"
+      },
+      {
+        "nombre": "Facturación y aspectos fiscales",
+        "riesgo_omision": "No deducibilidad del gasto, problemas SAT"
+      },
+      {
+        "nombre": "Causales de rescisión",
+        "riesgo_omision": "Imposibilidad de terminar ante incumplimiento"
+      },
+      {
+        "nombre": "Jurisdicción y legislación aplicable",
+        "riesgo_omision": "Litigio en jurisdicción desfavorable"
+      }
     ],
     "recomendadas": [
-      {"nombre": "Confidencialidad", "riesgo_omision": "Divulgación de información sensible sin consecuencia"},
-      {"nombre": "Penalización por incumplimiento", "riesgo_omision": "Sin incentivo de cumplimiento ni compensación ágil"},
-      {"nombre": "Terminación anticipada", "riesgo_omision": "Quedar atrapado en contrato no deseado"},
-      {"nombre": "Caso fortuito y fuerza mayor", "riesgo_omision": "Responsabilidad por eventos fuera de control"},
-      {"nombre": "Notificaciones", "riesgo_omision": "Notificaciones informales sin valor legal"},
-      {"nombre": "Protección de datos personales", "riesgo_omision": "Incumplimiento LFPDPPP, sanciones de la Secretaría Anticorrupción y Buen Gobierno. Si una de las partes trata datos personales por cuenta de la otra (persona encargada), no es opcional: la relación debe constar en cláusulas contractuales u otro instrumento jurídico (Art. 51 del Reglamento de la LFPDPPP, referencia en lo que no se oponga a la ley vigente)"},
-      {"nombre": "Totalidad del acuerdo", "riesgo_omision": "Acuerdos verbales previos invocados como válidos"},
-      {"nombre": "Modificaciones por escrito", "riesgo_omision": "Modificaciones verbales generan controversia"},
-      {"nombre": "No cesión sin consentimiento", "riesgo_omision": "Contraparte cede derechos a tercero desconocido"}
+      {
+        "nombre": "Confidencialidad",
+        "riesgo_omision": "Divulgación de información sensible sin consecuencia"
+      },
+      {
+        "nombre": "Penalización por incumplimiento",
+        "riesgo_omision": "Sin incentivo de cumplimiento ni compensación ágil"
+      },
+      {
+        "nombre": "Terminación anticipada",
+        "riesgo_omision": "Quedar atrapado en contrato no deseado"
+      },
+      {
+        "nombre": "Caso fortuito y fuerza mayor",
+        "riesgo_omision": "Responsabilidad por eventos fuera de control"
+      },
+      {
+        "nombre": "Notificaciones",
+        "riesgo_omision": "Notificaciones informales sin valor legal"
+      },
+      {
+        "nombre": "Protección de datos personales",
+        "riesgo_omision": "Incumplimiento LFPDPPP, sanciones de la Secretaría Anticorrupción y Buen Gobierno. Si una de las partes trata datos personales por cuenta de la otra (persona encargada), no es opcional: la relación debe constar en cláusulas contractuales u otro instrumento jurídico (Art. 51 del Reglamento de la LFPDPPP, referencia en lo que no se oponga a la ley vigente)"
+      },
+      {
+        "nombre": "Totalidad del acuerdo",
+        "riesgo_omision": "Acuerdos verbales previos invocados como válidos"
+      },
+      {
+        "nombre": "Modificaciones por escrito",
+        "riesgo_omision": "Modificaciones verbales generan controversia"
+      },
+      {
+        "nombre": "No cesión sin consentimiento",
+        "riesgo_omision": "Contraparte cede derechos a tercero desconocido"
+      }
     ]
   },
-
   "por_tipo": {
     "compraventa_mercantil": {
       "legislacion": "Código de Comercio Art. 371-387, CC Federal supletorio",
@@ -40,6 +87,11 @@
         "Saneamiento por evicción y vicios ocultos",
         "Procedimiento de recepción y rechazo",
         "Seguros (quién asume durante transporte)"
+      ],
+      "alertas": [
+        "RETENCIÓN RESICO: si el vendedor es persona física en Régimen Simplificado de Confianza y el comprador persona moral, el comprador debe retener el 1.25% de ISR (Art. 113-J LISR). Aplica aunque lo vendido sea un PRODUCTO: la venta de bienes es actividad empresarial de carácter comercial (Art. 16, fracc. I del CFF). No hay excepción legal por tratarse de mercancía",
+        "NO confundir con el IVA: en la enajenación de bienes por PF no hay retención de IVA (el Art. 1o-A, fracc. II de la LIVA no la incluye), salvo desperdicios adquiridos como insumo industrial o para comercialización (inciso b). Que no se retenga IVA no significa que no se retenga ISR",
+        "Preguntar siempre el régimen del vendedor y pedir Constancia de Situación Fiscal vigente antes de redactar la cláusula de retención"
       ]
     },
     "prestacion_servicios": {
@@ -58,7 +110,8 @@
       ],
       "alertas": [
         "SIEMPRE incluir cláusula de independencia para evitar riesgo laboral",
-        "Si PF presta a PM: incluir retención ISR 10% y retención IVA 2/3"
+        "Si PF presta a PM: la retención de ISR depende del régimen. 10% si tributa en actividades empresariales y profesionales (Art. 106, último párrafo, LISR); 1.25% si tributa en RESICO (Art. 113-J LISR). No fijar 10% en automático: pedir Constancia de Situación Fiscal",
+        "La retención de IVA por dos terceras partes aplica en ambos casos (Art. 1o-A fracc. II inciso a) LIVA; tasa en el Art. 3 fracc. I inciso a) de su Reglamento)"
       ]
     },
     "arrendamiento_comercial": {
@@ -79,7 +132,8 @@
       ],
       "alertas": [
         "ADVERTENCIA: arrendamiento de inmuebles puede regirse por CC estatal",
-        "Si arrendador es PF: retención ISR 10% por el arrendatario PM"
+        "Si arrendador es PF: retención de ISR del 10% (Art. 116 LISR) o del 1.25% si tributa en RESICO (Art. 113-J LISR, que incluye el uso o goce temporal de bienes)",
+        "Retención de IVA por dos terceras partes: la obligación nace del Art. 1o-A fracc. II inciso a) LIVA (no del inciso c), que es autotransporte) y la tasa del Art. 3 fracc. I inciso c) de su Reglamento"
       ]
     },
     "suministro": {
@@ -95,6 +149,11 @@
         "Procedimiento de pedidos",
         "Calidad y normas aplicables (NOM si aplica)",
         "Rechazo de mercancía no conforme"
+      ],
+      "alertas": [
+        "RETENCIÓN RESICO: si el vendedor es persona física en Régimen Simplificado de Confianza y el comprador persona moral, el comprador debe retener el 1.25% de ISR (Art. 113-J LISR). Aplica aunque lo vendido sea un PRODUCTO: la venta de bienes es actividad empresarial de carácter comercial (Art. 16, fracc. I del CFF). No hay excepción legal por tratarse de mercancía",
+        "Contrato de entregas recurrentes: fijar la retención por remisión al régimen y obligar a avisar cualquier cambio. Un cambio de régimen a medio contrato altera la retención de todos los pagos siguientes",
+        "Preguntar siempre el régimen del vendedor y pedir Constancia de Situación Fiscal vigente antes de redactar la cláusula de retención"
       ]
     },
     "distribucion_comision": {
@@ -110,6 +169,11 @@
         "Reportes de ventas (periodicidad, formato)",
         "No competencia durante y post-contractual",
         "Capacitación y soporte"
+      ],
+      "alertas": [
+        "DISTINGUIR LAS DOS FIGURAS, no se retiene igual. Distribución (compra para revender): si el distribuidor es PF en RESICO, retención del 1.25% de ISR (Art. 113-J LISR) y sin retención de IVA por la enajenación",
+        "Comisión (cobra comisión, no revende): si el comisionista es PF, retención de IVA por dos terceras partes (Art. 1o-A, fracc. II, inciso d) LIVA; tasa en el Art. 3, fracc. I, inciso b) de su Reglamento). Para ISR, verificar el régimen: en RESICO, 1.25%",
+        "Preguntar siempre el régimen del vendedor y pedir Constancia de Situación Fiscal vigente antes de redactar la cláusula de retención"
       ]
     },
     "franquicia": {
@@ -173,9 +237,13 @@
         "Aplicación de pagos (primero intereses, luego capital)"
       ],
       "alertas": [
-        "Si es entre partes relacionadas: verificar que la tasa sea de mercado (precios de transferencia)",
-        "Intereses causan IVA en operaciones entre empresas",
-        "Retención ISR si el mutuante es PF"
+        "Si es entre partes relacionadas: verificar que la contraprestación se pacte como entre partes independientes (Art. 179 LISR)",
+        "Verificar el supuesto concreto antes de afirmar que los intereses causan o no causan IVA: el Art. 15 fracc. X LIVA exenta varios tipos",
+        "Retención ISR si el mutuante es PF (Art. 135 LISR)",
+        "Determinar el régimen de cada parte. Para una PM del régimen general del Título II, integrar el crédito o deuda computable al ajuste anual por inflación conforme a los arts. 44–46 LISR y sus exclusiones. La vinculación entre las partes es irrelevante para este ajuste. Para RESICO PM (Título VII, capítulo XII) y Título III, verificar las reglas del régimen y sus supuestos particulares antes de calcular.",
+        "CAPITALIZACIÓN DELGADA: no son deducibles los intereses de deudas que excedan del triple del capital contable contraídas con partes relacionadas residentes en el extranjero (Art. 28 fracc. XXVII LISR)",
+        "LÍMITE A INTERESES NETOS: no deducibles los que excedan del 30% de la utilidad fiscal ajustada, sólo si los intereses devengados del ejercicio exceden de $20,000,000, cifra aplicable conjuntamente al grupo (Art. 28 fracc. XXXII LISR)",
+        "INTERESES COMO DIVIDENDOS: en créditos de partes relacionadas, los intereses se tratan como dividendos si se actualiza alguno de los cinco supuestos del Art. 11 LISR (incluida la promesa incondicional de pago a fecha determinable por el acreedor y los créditos respaldados)"
       ]
     },
     "compraventa_acciones": {
@@ -193,7 +261,7 @@
         "Garantía de pasivos ocultos"
       ],
       "alertas": [
-        "En SRL: requiere asamblea y modificación de estatutos",
+        "Inscribir en el libro especial de socios y publicar el aviso en el sistema electrónico de Economía (art. 73 LGSM). Si se modifica el contrato social, formalizar la reforma ante fedatario y tramitar su inscripción. Si se autoriza la cesión a un extraño, los socios pueden adquirir en las mismas condiciones dentro de los 15 días contados desde la junta que la autorizó. Si concurren varios, participan en proporción a sus aportaciones (art. 66 LGSM).",
         "Verificar restricciones estatutarias de transmisión",
         "ISR por enajenación de acciones: Art. 22 LISR (PM) o Art. 126 LISR (PF)"
       ]
@@ -215,22 +283,33 @@
       ]
     },
     "subcontratacion_especializada": {
-      "legislacion": "LFT Art. 12-15 (reforma 2021)",
+      "legislacion": "LFT Arts. 12 a 15 (reforma DOF 23-04-2021); Art. 15-D CFF; Art. 27 fracc. V LISR; Art. 5 fracc. II LIVA",
+      "requisitos_de_forma_legales": [
+        "Contrato POR ESCRITO que señale el objeto de los servicios a proporcionar o las obras a ejecutar (Art. 14 LFT)",
+        "Número APROXIMADO de trabajadores que participarán en el cumplimiento del contrato (Art. 14 LFT)"
+      ],
       "clausulas_especificas": [
-        "Servicio especializado (descripción clara y detallada)",
-        "Número de registro REPSE del contratista",
-        "Obligación del contratista de mantener registro REPSE vigente",
-        "Entrega periódica de comprobantes de cumplimiento: IMSS (SUA), INFONAVIT, ISR retenido nómina",
-        "Responsabilidad solidaria del contratante (Art. 15 LFT)",
+        "Servicio especializado: descripción clara y detallada, y constancia de que no forma parte del objeto social ni de la actividad económica preponderante del contratante (Arts. 13 LFT y 15-D CFF)",
+        "Número de registro del padrón del Art. 15 LFT (REPSE) del contratista",
+        "Obligación de mantener el registro vigente Y de acreditar su RENOVACIÓN, que es cada tres años (Art. 15 LFT)",
+        "Número aproximado de trabajadores asignados (requisito del Art. 14 LFT)",
+        "Entrega de la documentación para DEDUCIR en ISR: CFDI de pago de salarios, recibo bancario del entero de retenciones, pago de cuotas obrero patronales al IMSS y pago de aportaciones al INFONAVIT (Art. 27 fracc. V LISR)",
+        "Entrega de la documentación para ACREDITAR el IVA: copia de la declaración del IVA y acuse de recibo del pago del periodo, a más tardar el último día del mes siguiente al pago (Art. 5 fracc. II LIVA)",
+        "Entrega de esa documentación como CONDICIÓN DE PAGO, con derecho del contratante a retener la contraprestación mientras no se entregue",
+        "Indemnización por la deducción o el acreditamiento que el contratante pierda por incumplimiento del contratista, más actualizaciones, recargos y multas",
+        "Responsabilidad solidaria del contratante respecto de los trabajadores utilizados (Art. 14 LFT)",
         "Derecho de verificación del contratante",
         "Consecuencias del incumplimiento laboral del contratista",
         "El servicio NO puede ser la actividad principal del contratante",
         "Personal del contratista NO está bajo dirección del contratante"
       ],
       "alertas": [
-        "CRÍTICO: Sin registro REPSE, la subcontratación es ILEGAL",
-        "El contratante tiene responsabilidad solidaria si el contratista incumple con IMSS/INFONAVIT",
-        "La actividad debe ser realmente especializada y no la actividad preponderante del contratante"
+        "CRÍTICO: sin registro vigente del Art. 15 LFT, la subcontratación es ilegal",
+        "FISCAL: los pagos por subcontratación de personal NO tienen efectos de deducción ni de acreditamiento; los de servicios especializados sólo los tienen si se cumplen el registro y los requisitos de LISR y LIVA (Art. 15-D CFF). Omitir esta parte deja al cliente con un gasto no deducible y un IVA no acreditable",
+        "El contratante tiene responsabilidad solidaria si el contratista incumple con sus trabajadores (Art. 14 LFT)",
+        "La actividad debe ser realmente especializada y no la actividad preponderante del contratante",
+        "El contrato escrito con objeto y número aproximado de trabajadores no es buena práctica: es requisito del Art. 14 LFT",
+        "PENAL: los esquemas simulados de servicios especializados y la subcontratación de personal prohibida están tipificados como defraudación fiscal calificada (Art. 108, inciso i), CFF)"
       ]
     }
   }

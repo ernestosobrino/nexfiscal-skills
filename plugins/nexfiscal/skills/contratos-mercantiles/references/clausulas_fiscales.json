@@ -1,79 +1,185 @@
 {
-  "version": "1.0",
-  "ultima_actualizacion": "2026-03-28",
-  "fuente": "LISR, LIVA, CFF",
-
+  "version": "1.2",
+  "ultima_actualizacion": "2026-11-23",
+  "fuente": "LISR, LIVA y su Reglamento, CFF, LFT",
+  "nota_correccion": "Esta version agrega la retencion del 1.25% del Regimen Simplificado de Confianza (Art. 113-J LISR), que antes no se contemplaba; corrige el fundamento de la retencion de IVA (la obligacion esta en el Art. 1o-A de la LIVA, la tasa reducida de dos terceras partes en el Art. 3 fraccion I de su Reglamento); corrige el inciso aplicable al arrendamiento; y agrega los requisitos fiscales de los servicios especializados y las reglas de intereses que faltaban.",
+  "regla_previa_obligatoria": {
+    "titulo": "Preguntar el regimen fiscal antes de redactar cualquier clausula de retencion",
+    "detalle": "La tasa de retencion de ISR a una persona fisica depende del regimen en que tributa, no del tipo de contrato. Una clausula que fije 10% en automatico es incorrecta si la contraparte esta en RESICO.",
+    "regla_resico_transversal": "Si la persona fisica tributa en RESICO y quien paga es persona moral, hay retencion del 1.25% aunque lo vendido sea un PRODUCTO y no un servicio. El Art. 113-J abarca actividades empresariales, profesionales y el uso o goce temporal de bienes; 'actividades empresariales' incluye las comerciales conforme al Art. 16 fraccion I del CFF, es decir la compraventa de bienes. No existe excepcion legal por tratarse de mercancia. Esta entrada no esta ordenada por tipo de operacion: preguntar primero el regimen.",
+    "advertencia_iva": "En la enajenacion de bienes por persona fisica a persona moral NO hay retencion de IVA, porque el Art. 1o-A fraccion II de la LIVA solo la impone para servicios personales independientes, uso o goce de bienes, desperdicios, autotransporte de bienes y comisionistas. Que no haya retencion de IVA no implica que no haya retencion de ISR: son dos impuestos con listas distintas.",
+    "redaccion_recomendada": "Las partes reconocen que la retencion aplicable sera la que corresponda conforme al regimen fiscal que el prestador acredite mediante su Constancia de Situacion Fiscal vigente. El prestador se obliga a notificar por escrito cualquier cambio de regimen dentro de los cinco dias habiles siguientes, y respondera de las diferencias, actualizaciones, recargos y multas que su omision genere."
+  },
   "regla_general": {
     "facturacion": "Toda contraprestación debe ampararse con CFDI (Art. 29 CFF)",
     "iva": "Tasa general 16%, tasa 0% en ciertos supuestos (Art. 2-A LIVA), exento (Art. 15 LIVA)",
     "forma_pago": "Pagos > $2,000 deben ser bancarizados para deducibilidad (Art. 27 Fracc. III LISR)",
     "clausula_modelo_facturacion": "Las partes se obligan a emitir CFDI por cada contraprestación recibida conforme a los artículos 29 y 29-A del CFF, cumpliendo con todos los requisitos fiscales vigentes. El incumplimiento de esta obligación facultará a la parte afectada a retener el pago hasta la emisión del comprobante fiscal correspondiente."
   },
-
   "retenciones_por_operacion": {
     "servicios_profesionales_pf_a_pm": {
       "operacion": "PF presta servicios profesionales a PM",
       "retencion_isr": {
         "tasa": 10,
-        "fundamento": "Art. 106 párrafo segundo LISR",
-        "base": "Monto del pago sin IVA"
+        "fundamento": "Art. 106, último párrafo, LISR",
+        "base": "Monto del pago, sin deducción alguna",
+        "aplica_si": "La PF tributa en el régimen de actividades empresariales y profesionales"
+      },
+      "retencion_isr_resico": {
+        "tasa": 1.25,
+        "fundamento": "Art. 113-J LISR",
+        "base": "Monto del pago, sin considerar el IVA",
+        "aplica_si": "La PF tributa en el Régimen Simplificado de Confianza",
+        "nota": "Sustituye al 10%, no se suma. Se entera a más tardar el día 17 del mes inmediato posterior y se entrega CFDI de retención."
       },
       "retencion_iva": {
-        "tasa": "2/3 del IVA trasladado (10.6667%)",
-        "fundamento": "Art. 1-A Fracc. II inciso a) LIVA",
-        "base": "IVA trasladado"
+        "tasa": "2/3 del IVA trasladado",
+        "fundamento_obligacion": "Art. 1o-A, fracc. II, inciso a) LIVA",
+        "fundamento_tasa": "Art. 3, fracc. I, inciso a) del Reglamento de la LIVA",
+        "base": "IVA trasladado y efectivamente pagado",
+        "nota": "No cambia con el régimen de ISR: también aplica a una PF en RESICO."
       },
-      "clausula_modelo": "La parte contratante retendrá el 10% del monto de cada pago como ISR conforme al Art. 106 LISR, así como las dos terceras partes del IVA trasladado conforme al Art. 1-A Fracc. II LIVA, enterando dichas retenciones al SAT en los plazos de ley."
+      "clausula_modelo": "La parte contratante efectuará las retenciones de ISR e IVA que correspondan conforme al régimen fiscal que el prestador acredite: el 10% del monto del pago conforme al último párrafo del artículo 106 de la LISR, o el 1.25% conforme al artículo 113-J de la LISR si el prestador tributa en el Régimen Simplificado de Confianza; y en todo caso las dos terceras partes del IVA trasladado, conforme al artículo 1o-A, fracción II, inciso a) de la LIVA y al artículo 3, fracción I, inciso a) de su Reglamento. Las retenciones se enterarán al SAT en los plazos de ley y se entregará al prestador el comprobante fiscal correspondiente."
     },
     "arrendamiento_pf_a_pm": {
       "operacion": "PM paga renta a PF arrendador",
       "retencion_isr": {
         "tasa": 10,
-        "fundamento": "Art. 116 último párrafo LISR",
-        "base": "Monto de la renta sin IVA"
+        "fundamento": "Art. 116 LISR",
+        "base": "Monto de la renta, sin deducción alguna",
+        "aplica_si": "El arrendador PF tributa en el régimen de arrendamiento"
+      },
+      "retencion_isr_resico": {
+        "tasa": 1.25,
+        "fundamento": "Art. 113-J LISR",
+        "base": "Monto del pago, sin considerar el IVA",
+        "aplica_si": "El arrendador PF tributa en RESICO; el Art. 113-J incluye expresamente el otorgamiento del uso o goce temporal de bienes"
       },
       "retencion_iva": {
-        "tasa": "2/3 del IVA trasladado (10.6667%)",
-        "fundamento": "Art. 1-A Fracc. II inciso c) LIVA"
+        "tasa": "2/3 del IVA trasladado",
+        "fundamento_obligacion": "Art. 1o-A, fracc. II, inciso a) LIVA (uso o goce temporal de bienes otorgado por PF)",
+        "fundamento_tasa": "Art. 3, fracc. I, inciso c) del Reglamento de la LIVA",
+        "correccion": "El inciso c) del Art. 1o-A fracc. II de la LIVA NO aplica al arrendamiento: ése es el de autotransporte terrestre de bienes."
       },
-      "clausula_modelo": "El arrendatario retendrá el 10% del monto de cada renta como ISR conforme al Art. 116 LISR, así como las dos terceras partes del IVA trasladado conforme al Art. 1-A LIVA."
+      "clausula_modelo": "El arrendatario retendrá, conforme al régimen fiscal que el arrendador acredite, el 10% del monto de cada renta conforme al artículo 116 de la LISR, o el 1.25% conforme al artículo 113-J de la LISR si el arrendador tributa en el Régimen Simplificado de Confianza; así como las dos terceras partes del IVA trasladado conforme al artículo 1o-A, fracción II, inciso a) de la LIVA y al artículo 3, fracción I, inciso c) de su Reglamento."
     },
-    "autotransporte_pf": {
-      "operacion": "PF presta servicio de autotransporte terrestre de carga",
+    "enajenacion_bienes_pf_a_pm": {
+      "operacion": "PF vende bienes o mercancía a PM (compraventa, suministro, distribución)",
       "retencion_isr": {
         "tasa": 1.25,
-        "fundamento": "Regla RMF aplicable"
+        "fundamento": "Art. 113-J LISR",
+        "base": "Monto del pago, sin considerar el IVA",
+        "aplica_si": "El vendedor PF tributa en RESICO",
+        "razon": "La venta de bienes es actividad empresarial de carácter comercial (Art. 16, fracc. I del CFF) y queda dentro del supuesto del Art. 113-J",
+        "si_no_es_resico": "En venta ordinaria de mercancía como actividad empresarial, no se configura el 10% de honorarios. En venta patrimonial o de acciones verificar capítulo IV del Título IV, art. 126 LISR."
+      },
+      "retencion_iva": {
+        "aplica": false,
+        "razon": "El Art. 1o-A, fracc. II de la LIVA no incluye la enajenación de bienes por PF entre los supuestos de retención",
+        "excepcion": "Desperdicios adquiridos como insumo de la actividad industrial o para su comercialización: ahí sí hay retención (Art. 1o-A, fracc. II, inciso b) LIVA)"
+      },
+      "clausula_modelo": "El comprador retendrá el 1.25% del monto de cada pago por concepto de impuesto sobre la renta, conforme al artículo 113-J de la Ley del Impuesto sobre la Renta, en tanto el vendedor tribute en el Régimen Simplificado de Confianza, y le entregará el comprobante fiscal de la retención. El vendedor se obliga a acreditar su régimen mediante Constancia de Situación Fiscal vigente y a notificar por escrito cualquier cambio de régimen dentro de los cinco días hábiles siguientes.",
+      "error_frecuente": "Omitir esta retención por razonar 'es una compraventa, no un servicio'. El criterio correcto es el régimen del vendedor, no la naturaleza de la operación."
+    },
+    "autotransporte_pf": {
+      "operacion": "PF presta servicio de autotransporte terrestre de carga pagado por una persona moral",
+      "retencion_isr": {
+        "criterio": "Solicitar régimen, residencia, naturaleza del ingreso y tipo de pagador; sin esos datos, dejar la tasa indeterminada. La actividad empresarial por sí sola no activa el art. 106.",
+        "si_pf_resico_y_paga_pm": {
+          "tasa": 1.25,
+          "base": "Pago efectivamente realizado sin IVA",
+          "fundamento": "Art. 113-J LISR, verificar excepciones vigentes"
+        }
       },
       "retencion_iva": {
         "tasa": 4,
-        "fundamento": "Art. 1-A Fracc. II inciso c) LIVA"
+        "fundamento_obligacion": "Art. 1o-A, fracc. II, inciso c) LIVA",
+        "fundamento_tasa": "Art. 3, fracc. II del Reglamento de la LIVA",
+        "base": "4% del valor de la contraprestación efectivamente pagada",
+        "nota": "Aplica tanto si el transportista es PF como PM."
       }
     },
     "comisiones_pf": {
       "operacion": "PF recibe comisiones de PM",
       "retencion_isr": {
-        "tasa": 10,
-        "fundamento": "Art. 106 LISR"
+        "criterio": "Solicitar régimen, residencia, naturaleza del ingreso y tipo de pagador; sin esos datos, dejar la tasa indeterminada. La actividad empresarial por sí sola no activa el art. 106.",
+        "si_pf_resico_y_paga_pm": {
+          "tasa": 1.25,
+          "base": "Pago efectivamente realizado sin IVA",
+          "fundamento": "Art. 113-J LISR, verificar excepciones vigentes"
+        }
       },
       "retencion_iva": {
-        "tasa": "2/3 del IVA",
-        "fundamento": "Art. 1-A LIVA"
+        "tasa": "2/3 del IVA trasladado",
+        "fundamento_obligacion": "Art. 1o-A, fracc. II, inciso d) LIVA (servicios prestados por comisionistas, cuando sean PF)",
+        "fundamento_tasa": "Art. 3, fracc. I, inciso b) del Reglamento de la LIVA"
       }
     },
     "pm_a_pm": {
       "operacion": "PM paga a PM",
       "retencion_isr": "No aplica retención (salvo casos especiales)",
-      "retencion_iva": "No aplica retención",
-      "nota": "Ambas partes son responsables de declarar y pagar sus propios impuestos"
+      "retencion_iva": "Determinar por supuesto, incluido autotransporte terrestre de bienes (4% de la contraprestación pagada) y adquisición de desperdicios del art. 1-A, fracc. II, inciso b), LIVA.",
+      "nota": "Ambas partes son responsables de declarar y pagar sus propios impuestos",
+      "no_extrapolar": "Esta entrada aplica SOLO cuando ambas partes son personas morales. No usarla para concluir que una compraventa no genera retención: si el vendedor es persona física en RESICO, sí la genera (ver enajenacion_bienes_pf_a_pm)."
     },
     "intereses": {
       "operacion": "Pago de intereses",
-      "iva": "Los intereses derivados de operaciones mercantiles/financieras causan IVA 16%",
-      "retencion": "Si el acreedor es PF, retención ISR según tabla Art. 135 LISR",
-      "precios_transferencia": "Si es entre partes relacionadas, la tasa de interés debe ser de mercado (Art. 179 LISR)"
+      "iva": "Verificar el supuesto concreto antes de afirmar que causan o no causan IVA: el Art. 15, fracc. X de la LIVA exenta varios tipos de intereses. No afirmar '16% siempre'.",
+      "retencion": "Si el acreedor es PF, retención ISR según el Capítulo VI del Título IV de la LISR (Art. 135 LISR)",
+      "precios_transferencia": "Si es entre partes relacionadas, la contraprestación debe pactarse como lo harían partes independientes en operaciones comparables (Art. 179 LISR)",
+      "ajuste_anual_por_inflacion": {
+        "aplica_a": "Determinar el régimen de cada parte. Para una PM del régimen general del Título II, integrar el crédito o deuda computable al ajuste anual por inflación conforme a los arts. 44–46 LISR y sus exclusiones. La vinculación entre las partes es irrelevante para este ajuste. Para RESICO PM (Título VII, capítulo XII) y Título III, verificar las reglas del régimen y sus supuestos particulares antes de calcular.",
+        "fundamento": "Arts. 44–46 y 206–215 LISR."
+      },
+      "capitalizacion_delgada": {
+        "regla": "No son deducibles los intereses que deriven de deudas que excedan del triple del capital contable, cuando provengan de deudas contraídas con partes relacionadas residentes en el extranjero",
+        "fundamento": "Art. 28, fracc. XXVII LISR"
+      },
+      "limite_intereses_netos": {
+        "regla": "No son deducibles los intereses netos del ejercicio que excedan del 30% de la utilidad fiscal ajustada",
+        "umbral": "Sólo aplica a contribuyentes cuyos intereses devengados del ejercicio excedan de $20,000,000; la cantidad se aplica conjuntamente a todo el grupo",
+        "fundamento": "Art. 28, fracc. XXXII LISR"
+      },
+      "intereses_tratados_como_dividendos": {
+        "regla": "En créditos otorgados a una PM por una parte relacionada, los intereses tienen tratamiento fiscal de dividendos si se actualiza alguno de cinco supuestos",
+        "supuestos": [
+          "Promesa incondicional de pago a fecha determinable en cualquier momento por el acreedor",
+          "Intereses no deducibles conforme al Art. 27, fracc. XIII LISR",
+          "Derecho del acreedor a intervenir en la dirección o administración de la deudora en caso de incumplimiento",
+          "Intereses condicionados a la obtención de utilidades o fijados con base en ellas",
+          "Intereses provenientes de créditos respaldados"
+        ],
+        "fundamento": "Art. 11 LISR"
+      }
+    },
+    "servicios_especializados_subcontratacion": {
+      "operacion": "Subcontratación de servicios u obras especializadas (REPSE)",
+      "regla_base": "No tienen efectos fiscales de deducción ni acreditamiento los pagos por subcontratación de personal. Los pagos por servicios u obras especializadas sí los tienen, siempre que el contratista cuente con el registro del Art. 15 LFT y se cumplan los requisitos de la LISR y la LIVA",
+      "fundamento_base": "Art. 15-D CFF",
+      "requisitos_deduccion_isr": {
+        "momento": "Al efectuar el pago de la contraprestación",
+        "obligaciones_del_contratante": [
+          "Verificar que el contratista cuente con el registro del Art. 15 LFT",
+          "Obtener copia de los CFDI de pago de salarios de los trabajadores que prestaron el servicio",
+          "Obtener el recibo de pago expedido por institución bancaria por la declaración de entero de las retenciones de esos trabajadores",
+          "Obtener el pago de las cuotas obrero patronales al IMSS",
+          "Obtener el pago de las aportaciones al INFONAVIT"
+        ],
+        "fundamento": "Art. 27, fracc. V LISR, párrafo adicionado DOF 23-04-2021"
+      },
+      "requisitos_acreditamiento_iva": {
+        "obligaciones_del_contratante": [
+          "Verificar el registro del Art. 15 LFT",
+          "Obtener copia de la declaración del IVA del periodo en que pagó la contraprestación",
+          "Obtener el acuse de recibo del pago correspondiente"
+        ],
+        "plazo_de_entrega": "El contratista debe entregar la documentación a más tardar el último día del mes siguiente a aquél en que el contratante pagó la contraprestación y el IVA trasladado",
+        "fundamento": "Art. 5, fracc. II LIVA"
+      },
+      "clausula_modelo": "La entrega de la documentación prevista en el artículo 27, fracción V de la LISR y en el artículo 5, fracción II de la LIVA, así como la acreditación del registro vigente a que se refiere el artículo 15 de la Ley Federal del Trabajo, son condición de pago. El contratante podrá retener el pago de la contraprestación mientras dicha documentación no se entregue en los plazos de ley, sin que ello se considere incumplimiento de su parte. El contratista indemnizará al contratante por la deducción o el acreditamiento que éste pierda por causa de su incumplimiento, así como por las actualizaciones, recargos y multas correspondientes.",
+      "riesgo_penal": "Utilizar esquemas simulados de prestación de servicios especializados, o realizar la subcontratación de personal prohibida, está tipificado como conducta de defraudación fiscal calificada (Art. 108, inciso i), CFF)"
     }
   },
-
   "clausula_indemnizacion_fiscal": {
     "descripcion": "Cláusula para proteger a una parte si la otra incumple obligaciones fiscales",
     "modelo": "Cada parte será responsable del cumplimiento de sus obligaciones fiscales derivadas del presente contrato. En caso de que alguna de las partes genere un perjuicio fiscal a la otra por incumplimiento de sus obligaciones tributarias (incluyendo pero no limitado a: no emitir CFDI, emitir CFDI con errores, aparecer en listas del Art. 69-B del CFF, no enterar retenciones), la parte incumplida indemnizará a la parte afectada por todos los daños y perjuicios causados, incluyendo impuestos, recargos, multas y actualizaciones que la autoridad fiscal determine."

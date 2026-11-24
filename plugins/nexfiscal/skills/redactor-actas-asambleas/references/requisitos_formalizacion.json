@@ -1,8 +1,8 @@
 {
-  "version": "1.0",
-  "ultima_actualizacion": "2026-03-28",
-  "fuente": "LGSM, Código de Comercio, Código Civil Federal",
-
+  "version": "1.2",
+  "ultima_actualizacion": "2026-11-23",
+  "fuente": "LGSM, Código de Comercio (Art. 50 Bis), Código Civil Federal, CFF (Arts. 27 y 32-B Ter), LISR (Arts. 10 y 78)",
+  "nota_correccion": "Esta version corrige el canal de publicaciones societarias (sistema electronico de la Secretaria de Economia desde la reforma DOF 13-06-2014, no Diario Oficial ni periodico del domicilio) y agrega los efectos fiscales de los actos corporativos que antes no se senalaban.",
   "actos_corporativos": {
     "constitucion_sociedad": {
       "acto": "Constitución de sociedad mercantil",
@@ -16,7 +16,6 @@
       "plazo": "Inscripción RPPC dentro de 15 días hábiles",
       "consecuencias_incumplimiento": "Sin inscripción, la sociedad es irregular (Art. 2 LGSM). Los socios responden solidaria e ilimitadamente."
     },
-
     "aprobacion_estados_financieros": {
       "acto": "Aprobación de estados financieros e informe del administrador",
       "libro_actas": true,
@@ -26,7 +25,6 @@
       "aviso_sat": false,
       "fundamento": "Art. 181 Fracc. I LGSM"
     },
-
     "distribucion_dividendos": {
       "acto": "Decreto de distribución de dividendos/utilidades",
       "libro_actas": true,
@@ -34,10 +32,10 @@
       "rppc": false,
       "publicacion": false,
       "aviso_sat": false,
-      "nota": "Retención ISR 10% sobre dividendos distribuidos a PF (Art. 140 LISR). Actualizar CUFIN.",
+      "nota": "Dos impuestos distintos e independientes: (1) la persona moral que distribuye calcula y entera ISR aplicando la tasa del Art. 9 con el factor de 1.4286, salvo que los dividendos provengan de CUFIN, caso en el que no se paga (Art. 10 LISR); es pago definitivo, a más tardar el día 17 del mes siguiente. (2) Además se retiene el 10% de ISR a las personas físicas (Art. 140 LISR). Actualizar CUFIN.",
+      "efecto_fiscal_critico": true,
       "fundamento": "Art. 181, 19 LGSM"
     },
-
     "nombramiento_administrador": {
       "acto": "Nombramiento o cambio de administrador único o consejo de administración",
       "libro_actas": true,
@@ -49,7 +47,6 @@
       "fundamento": "Art. 21 Fracc. VII Código de Comercio, Art. 142 LGSM",
       "nota": "Es de los pocos actos de asamblea ORDINARIA que SÍ requieren inscripción RPPC"
     },
-
     "nombramiento_comisario": {
       "acto": "Nombramiento o cambio de comisario",
       "libro_actas": true,
@@ -59,7 +56,6 @@
       "aviso_sat": false,
       "fundamento": "Art. 181 Fracc. II LGSM"
     },
-
     "otorgamiento_poderes": {
       "acto": "Otorgamiento de poderes",
       "libro_actas": true,
@@ -70,7 +66,6 @@
       "fundamento": "Art. 10 LGSM, Art. 2554 CC",
       "nota": "Los poderes generales (dominio, administración, pleitos) se inscriben. Los especiales no siempre."
     },
-
     "revocacion_poderes": {
       "acto": "Revocación de poderes",
       "libro_actas": true,
@@ -81,57 +76,61 @@
       "fundamento": "Art. 2596 CC",
       "nota": "La revocación debe inscribirse para que surta efectos frente a terceros"
     },
-
     "aumento_capital_fijo": {
       "acto": "Aumento de capital social FIJO",
       "libro_actas": true,
       "protocolizacion": true,
       "rppc": true,
       "publicacion": false,
-      "aviso_sat": true,
-      "aviso_sat_detalle": "Avisar cambio de capital en situación fiscal",
+      "aviso_sat": "Según la operación",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo.",
       "fundamento": "Art. 182 Fracc. III, 194 LGSM",
-      "tipo_asamblea": "Extraordinaria"
+      "tipo_asamblea": "Extraordinaria",
+      "preferencia_srl": "En la S. de R.L., el art. 72 LGSM da a cada socio preferencia proporcional para suscribir las nuevas partes sociales en un aumento. El contrato social o el acuerdo de aumento puede suprimirla."
     },
-
     "disminucion_capital_fijo": {
       "acto": "Disminución de capital social FIJO",
       "libro_actas": true,
       "protocolizacion": true,
       "rppc": true,
       "publicacion": true,
-      "publicacion_detalle": "Publicar acuerdo en periódico oficial del domicilio. Acreedores tienen derecho de oposición por 5 días (Art. 9 LGSM)",
-      "aviso_sat": true,
-      "fundamento": "Art. 182 Fracc. III, 9 LGSM",
-      "tipo_asamblea": "Extraordinaria"
+      "publicacion_detalle": "Publicar en el sistema electrónico establecido por la Secretaría de Economía (Art. 9o LGSM, párrafo reformado DOF 13-06-2014). Los acreedores pueden oponerse desde que la sociedad toma la decisión y hasta cinco días después de la última publicación.",
+      "aviso_sat": "Según la operación",
+      "efecto_fiscal": "Art. 78 LISR. Fracción I: calcular el excedente positivo del reembolso por acción sobre la CUCA por acción a la fecha del pago, multiplicado por las acciones reembolsadas. Sólo puede provenir de la CUFIN proporcional a esas acciones. Fracción II: comparar el capital contable del estado financiero aprobado para la reducción con la CUCA a la fecha de la reducción, limitar al importe de la reducción y restar la utilidad distribuida de la fracción I. Aplicar la CUFIN disponible sin duplicarla. Sobre la utilidad gravable sin CUFIN aplicar el factor 1.4286 y la tasa del art. 9. Conciliar los movimientos de CUCA y CUFIN y enterar conjuntamente ambos impuestos.",
+      "efecto_fiscal_critico": true,
+      "fundamento": "Art. 182 Fracc. III, 9o LGSM; Art. 78 LISR",
+      "tipo_asamblea": "Extraordinaria",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
     },
-
     "aumento_capital_variable": {
       "acto": "Aumento de capital social VARIABLE",
       "libro_actas": true,
       "libro_variaciones": true,
-      "protocolizacion": false,
-      "rppc": false,
-      "publicacion": false,
-      "aviso_sat": false,
+      "protocolizacion": "Si se reforma el contrato o se acuerda en extraordinaria (art. 194 LGSM)",
+      "rppc": "Si se reforma el contrato o se acuerda en extraordinaria (art. 194 LGSM)",
+      "publicacion": "Cuando lo exija el acto (incluido el art. 9 LGSM en reembolso o liberación de exhibiciones).",
+      "aviso_sat": "Según la operación",
       "fundamento": "Art. 213-215 LGSM",
-      "tipo_asamblea": "Ordinaria (salvo pacto contrario en estatutos)",
-      "nota": "Solo se anota en el libro de registro de variaciones de capital. Es el procedimiento más sencillo."
+      "tipo_asamblea": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
+      "nota": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
+      "preferencia_srl": "En la S. de R.L., el art. 72 LGSM da a cada socio preferencia proporcional para suscribir las nuevas partes sociales en un aumento. El contrato social o el acuerdo de aumento puede suprimirla.",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
     },
-
     "disminucion_capital_variable": {
       "acto": "Disminución de capital social VARIABLE",
       "libro_actas": true,
       "libro_variaciones": true,
-      "protocolizacion": false,
-      "rppc": false,
-      "publicacion": false,
-      "aviso_sat": false,
-      "fundamento": "Art. 213-215 LGSM",
-      "tipo_asamblea": "Ordinaria",
-      "nota": "Solo se anota en libro de variaciones. No puede reducirse a menos del capital fijo mínimo. Socios tienen derecho de retiro."
+      "protocolizacion": "Si se reforma el contrato o se acuerda en extraordinaria (art. 194 LGSM)",
+      "rppc": "Si se reforma el contrato o se acuerda en extraordinaria (art. 194 LGSM)",
+      "publicacion": "Cuando lo exija el acto (incluido el art. 9 LGSM en reembolso o liberación de exhibiciones).",
+      "aviso_sat": "Según la operación",
+      "fundamento": "Art. 213-215 LGSM; derecho de retiro: Art. 220 LGSM",
+      "tipo_asamblea": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
+      "efecto_fiscal": "Art. 78 LISR. Fracción I: calcular el excedente positivo del reembolso por acción sobre la CUCA por acción a la fecha del pago, multiplicado por las acciones reembolsadas. Sólo puede provenir de la CUFIN proporcional a esas acciones. Fracción II: comparar el capital contable del estado financiero aprobado para la reducción con la CUCA a la fecha de la reducción, limitar al importe de la reducción y restar la utilidad distribuida de la fracción I. Aplicar la CUFIN disponible sin duplicarla. Sobre la utilidad gravable sin CUFIN aplicar el factor 1.4286 y la tasa del art. 9. Conciliar los movimientos de CUCA y CUFIN y enterar conjuntamente ambos impuestos.",
+      "efecto_fiscal_critico": true,
+      "nota": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
     },
-
     "modificacion_estatutos": {
       "acto": "Cualquier modificación a escritura/estatutos sociales",
       "libro_actas": true,
@@ -140,9 +139,9 @@
       "publicacion": false,
       "aviso_sat": "Depende del cambio (domicilio, denominación, objeto → sí)",
       "fundamento": "Art. 194 LGSM",
-      "tipo_asamblea": "Extraordinaria"
+      "tipo_asamblea": "Extraordinaria",
+      "nota_sc": "Si la sociedad es civil, la regla es otra: modificación por consentimiento unánime (Art. 2698 CCF) e inscripción en el Registro de Sociedades Civiles (Art. 2694 CCF), no en el RPPC"
     },
-
     "cambio_domicilio": {
       "acto": "Cambio de domicilio social",
       "libro_actas": true,
@@ -154,7 +153,6 @@
       "fundamento": "Art. 182, 194 LGSM",
       "tipo_asamblea": "Extraordinaria"
     },
-
     "cambio_denominacion": {
       "acto": "Cambio de denominación o razón social",
       "libro_actas": true,
@@ -165,77 +163,79 @@
       "fundamento": "Art. 182, 194 LGSM",
       "tipo_asamblea": "Extraordinaria"
     },
-
     "transmision_acciones_sa": {
       "acto": "Compraventa/cesión de acciones (SA)",
       "libro_actas": false,
       "libro_registro_acciones": true,
       "protocolizacion": false,
       "rppc": false,
-      "publicacion": false,
-      "aviso_sat": false,
+      "publicacion": true,
+      "aviso_sat": true,
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 111, 128, 130 LGSM",
-      "nota": "Se realiza por endoso del título accionario y anotación en libro de registro. Si hay cláusula de preferencia en estatutos, se debe respetar."
+      "nota": "Inscribir la transmisión en el registro de acciones y publicar aviso conforme al art. 129 LGSM. Verificar las restricciones estatutarias."
     },
-
     "cesion_partes_sociales_srl": {
       "acto": "Cesión de partes sociales (SRL)",
       "libro_actas": true,
-      "protocolizacion": true,
-      "rppc": true,
-      "publicacion": false,
-      "aviso_sat": false,
+      "protocolizacion": "Si se reforma el contrato social",
+      "rppc": "Si se reforma el contrato social",
+      "publicacion": true,
+      "aviso_sat": true,
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 65-66 LGSM",
-      "tipo_asamblea": "Extraordinaria (modifica estatutos)",
-      "nota": "Socios tienen derecho de preferencia por 15 días. Requiere aprobación de asamblea."
+      "tipo_asamblea": "Consentimiento conforme al art. 65 LGSM",
+      "mayoria": "Consentimiento de los socios que representen la mayoría del capital social, salvo que los estatutos pidan una proporción mayor (Art. 65 LGSM; regla especial frente al Art. 83)",
+      "nota": "Inscribir en el libro especial de socios y publicar el aviso en el sistema electrónico de Economía (art. 73 LGSM). Si se modifica el contrato social, formalizar la reforma ante fedatario y tramitar su inscripción. Si se autoriza la cesión a un extraño, los socios pueden adquirir en las mismas condiciones dentro de los 15 días contados desde la junta que la autorizó. Si concurren varios, participan en proporción a sus aportaciones (art. 66 LGSM)."
     },
-
     "admision_socio_srl": {
       "acto": "Admisión de nuevo socio (SRL)",
       "libro_actas": true,
-      "protocolizacion": true,
-      "rppc": true,
-      "publicacion": false,
-      "aviso_sat": false,
+      "protocolizacion": "Si se reforma el contrato social",
+      "rppc": "Si se reforma el contrato social",
+      "publicacion": true,
+      "aviso_sat": true,
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 65 LGSM",
-      "tipo_asamblea": "Extraordinaria"
+      "tipo_asamblea": "Consentimiento conforme al art. 65 LGSM",
+      "mayoria": "Consentimiento de los socios que representen la mayoría del capital social, salvo proporción mayor en estatutos (Art. 65 LGSM)",
+      "nota": "Inscribir en el libro especial de socios y publicar el aviso en el sistema electrónico de Economía (art. 73 LGSM). Si se modifica el contrato social, formalizar la reforma ante fedatario y tramitar su inscripción. Si se autoriza la cesión a un extraño, los socios pueden adquirir en las mismas condiciones dentro de los 15 días contados desde la junta que la autorizó. Si concurren varios, participan en proporción a sus aportaciones (art. 66 LGSM)."
     },
-
     "exclusion_socio": {
       "acto": "Exclusión de socio",
       "libro_actas": true,
       "protocolizacion": true,
       "rppc": true,
       "publicacion": false,
-      "aviso_sat": false,
+      "aviso_sat": true,
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 50 LGSM",
-      "nota": "El socio excluido tiene derecho a su cuota de liquidación"
+      "nota": "El socio excluido tiene derecho a su cuota de liquidación. El pago de esa cuota puede tener efecto fiscal de reembolso (Art. 78 LISR)."
     },
-
     "fusion": {
       "acto": "Fusión de sociedades",
       "libro_actas": true,
       "protocolizacion": true,
       "rppc": true,
       "publicacion": true,
-      "publicacion_detalle": "Publicar acuerdos de fusión en Diario Oficial y periódico del domicilio. 3 meses para oposición de acreedores.",
+      "publicacion_detalle": "Inscribir los acuerdos en el RPPC y publicarlos en el sistema electrónico establecido por la Secretaría de Economía; cada sociedad publica además su último balance y, las que dejen de existir, el sistema para extinguir su pasivo (Art. 223 LGSM, reformado DOF 13-06-2014).",
+      "plazo_oposicion": "La fusión no surte efecto sino tres meses después de la INSCRIPCIÓN, no de la publicación; en ese plazo cualquier acreedor puede oponerse judicialmente en la vía sumaria (Art. 224 LGSM)",
       "aviso_sat": true,
       "fundamento": "Art. 222-226 LGSM",
       "tipo_asamblea": "Extraordinaria de cada sociedad"
     },
-
     "escision": {
       "acto": "Escisión de sociedad",
       "libro_actas": true,
       "protocolizacion": true,
       "rppc": true,
       "publicacion": true,
-      "publicacion_detalle": "Publicar extracto de resolución, estados financieros y proyecto de escisión. 45 días naturales para oposición.",
+      "publicacion_detalle": "Protocolizar ante fedatario público, inscribir en el RPPC y publicar un extracto de la resolución en el sistema electrónico establecido por la Secretaría de Economía, indicando que el texto completo está a disposición de socios y acreedores en el domicilio social durante 45 días naturales contados a partir de que se hubieren efectuado la inscripción y la publicación (Art. 228 Bis fracc. V LGSM).",
+      "mayoria_requerida": "La exigida para modificar el contrato social (Art. 228 Bis fracc. I). En S.R.L. remite al Art. 83, no al 77",
       "aviso_sat": true,
       "fundamento": "Art. 228 Bis LGSM",
       "tipo_asamblea": "Extraordinaria"
     },
-
     "transformacion": {
       "acto": "Transformación de tipo societario",
       "libro_actas": true,
@@ -246,7 +246,6 @@
       "fundamento": "Art. 227-228 LGSM",
       "tipo_asamblea": "Extraordinaria"
     },
-
     "disolucion": {
       "acto": "Disolución de la sociedad",
       "libro_actas": true,
@@ -258,14 +257,48 @@
       "fundamento": "Art. 229, 232 LGSM",
       "tipo_asamblea": "Extraordinaria"
     },
-
+    "aviso_socios_accionistas": {
+      "acto": "Aviso de actualización de socios, accionistas y estructura orgánica ante el SAT",
+      "libro_actas": false,
+      "protocolizacion": false,
+      "rppc": false,
+      "publicacion": false,
+      "aviso_sat": true,
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "cuando_aplica": "Cada vez que haya modificación o incorporación respecto de esas personas: admisión y exclusión de socios, cesión de partes sociales, transmisión de acciones, cambio de administración",
+      "fundamento": "Art. 27, apartado B, fracción VI del CFF",
+      "nota": "Obligación independiente de la formalización societaria. Un acta correcta no la sustituye."
+    },
+    "rfc_en_acta_y_libro_de_socios": {
+      "acto": "Anotación del RFC de socios y accionistas",
+      "libro_actas": true,
+      "protocolizacion": false,
+      "rppc": false,
+      "publicacion": false,
+      "aviso_sat": false,
+      "detalle": "Anotar en el libro de socios y accionistas la clave del RFC de cada socio y accionista y, en cada acta de asamblea, el RFC de quienes concurran a ella",
+      "fundamento": "Art. 27, apartado B, fracción V del CFF",
+      "nota": "Incluir el campo de RFC en la lista de asistencia de toda acta."
+    },
+    "beneficiario_controlador": {
+      "acto": "Integración y actualización del expediente de beneficiario controlador",
+      "libro_actas": false,
+      "protocolizacion": false,
+      "rppc": false,
+      "publicacion": false,
+      "aviso_sat": "Sólo cuando la autoridad lo requiera",
+      "detalle": "Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "cuando_aplica": "Constitución y modificaciones en identidad o participación de los beneficiarios controladores",
+      "fundamento": "Arts. 32-B Ter, Quáter y Quinquies CFF",
+      "nota": "No es un aviso periódico: es un expediente que debe estar actualizado y disponible."
+    },
     "liquidacion_final": {
       "acto": "Liquidación final y cancelación",
       "libro_actas": true,
       "protocolizacion": true,
       "rppc": true,
       "publicacion": true,
-      "publicacion_detalle": "Publicar balance final de liquidación",
+      "publicacion_detalle": "Publicar el balance final en el sistema electrónico establecido por la Secretaría de Economía; los accionistas tienen quince días desde la última publicación para presentar reclamaciones a los liquidadores (Art. 247 fracc. II LGSM, reformado DOF 13-06-2014)",
       "aviso_sat": true,
       "aviso_sat_detalle": "Cancelación de RFC, declaración final de liquidación",
       "fundamento": "Art. 242-249 LGSM"

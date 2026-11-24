@@ -1,15 +1,16 @@
 {
-  "version": "1.0",
-  "ultima_actualizacion": "2026-03-28",
-  "fuente": "LGSM Arts. 20, 77, 182, 189-191",
-
+  "version": "1.2",
+  "ultima_actualizacion": "2026-11-23",
+  "fuente": "LGSM Arts. 9o, 65, 66, 77, 83, 182, 186, 189-191, 213, 220, 260; Código de Comercio Art. 50 Bis; Código Civil Federal Arts. 2690-2720; LGSM arts. 72, 73, 79, 129, 216 y 219; LISR art. 78; CFF arts. 27 y 32-B Ter a Quinquies; RMF 2026, regla 2.4.14",
+  "nota_correccion": "Esta version corrige: (a) el quorum de la S.A. expresado como 50%+1, que la ley enuncia como 'por lo menos la mitad'; (b) la mayoria para modificar el contrato social de la S.R.L., que es la del Art. 83 y no la del Art. 77; (c) el canal de publicaciones societarias, que desde la reforma DOF 13-06-2014 es el sistema electronico de la Secretaria de Economia; (d) el fundamento del derecho de retiro, que es el Art. 220; (e) el tope de ingresos de la SAS, que es un valor que se actualiza cada ano.",
   "sa_de_cv": {
     "nombre": "Sociedad Anónima de Capital Variable",
     "asamblea_ordinaria": {
       "primera_convocatoria": {
-        "quorum": "50% + 1 del capital social",
-        "mayoria": "Mayoría simple de los presentes",
-        "fundamento": "Art. 189 y 190 LGSM"
+        "quorum": "Por lo menos la mitad del capital social",
+        "quorum_nota": "La ley dice 'por lo menos, la mitad'. No es 50% + 1: con dos accionistas al 50/50, la mitad exacta sí reúne quórum.",
+        "mayoria": "Mayoría de los votos presentes",
+        "fundamento": "Art. 189 LGSM"
       },
       "segunda_convocatoria": {
         "quorum": "Cualquier porcentaje del capital representado",
@@ -21,46 +22,50 @@
     },
     "asamblea_extraordinaria": {
       "primera_convocatoria": {
-        "quorum": "75% del capital social",
-        "mayoria": "50% + 1 del capital social total",
+        "quorum": "Por lo menos las tres cuartas partes del capital",
+        "mayoria": "Voto de las acciones que representen la mitad del capital social",
+        "salvo": "Que el contrato social fije una mayoría más elevada",
         "fundamento": "Art. 190 LGSM"
       },
       "segunda_convocatoria": {
-        "quorum": "50% + 1 del capital social",
-        "mayoria": "50% + 1 del capital social total",
+        "quorum": "Cualquiera que sea el número de acciones representadas",
+        "quorum_nota": "No existe quórum reforzado en segunda convocatoria; lo que no baja es el umbral de votación.",
+        "mayoria": "Siempre el voto favorable de acciones que representen por lo menos la mitad del capital social",
         "fundamento": "Art. 191 LGSM"
       }
     },
     "convocatoria": {
       "quien_convoca": "Administrador único, Consejo de Administración, o Comisario",
-      "forma": "Publicación en el periódico oficial del domicilio o en Diario Oficial",
-      "anticipacion": "Al menos 15 días antes de la fecha de la asamblea",
+      "forma": "Publicación de un aviso en el sistema electrónico establecido por la Secretaría de Economía (PSM)",
+      "forma_nota": "Desde la reforma DOF 13-06-2014 ya no se publica en el Diario Oficial ni en el periódico del domicilio. Regla general: Art. 50 Bis del Código de Comercio; surte efectos al día siguiente de la publicación.",
+      "anticipacion": "Plazo fijado por los estatutos; a falta de pacto, quince días antes de la reunión (art. 186 LGSM).",
       "contenido": "Orden del día completo",
       "fundamento": "Art. 186-188 LGSM",
       "asamblea_totalitaria": "Si está representado el 100% del capital, puede celebrarse sin convocatoria previa (Art. 188 LGSM)"
     },
     "capital_variable": {
       "aumento_variable": {
-        "tipo_asamblea": "Ordinaria (salvo pacto en estatutos)",
-        "quorum": "50% + 1 del capital (primera) / cualquier porcentaje (segunda)",
-        "formalizacion": "Solo anotación en libro de variaciones de capital",
-        "protocolizacion": false,
-        "rppc": false,
+        "tipo_asamblea": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
+        "quorum": "Según el órgano y convocatoria aplicables",
+        "formalizacion": "Libro de variaciones y requisitos del acto. Si se reembolsa a socios o se les libera de exhibiciones pendientes, aplicar publicidad y oposición del art. 9 LGSM.",
+        "protocolizacion": "Si se reforma el contrato o el acuerdo es de extraordinaria (arts. 194 y 216)",
+        "rppc": "Si se reforma el contrato o el acuerdo es de extraordinaria (arts. 194 y 216)",
         "fundamento": "Art. 213-215 LGSM"
       },
       "disminucion_variable": {
-        "tipo_asamblea": "Ordinaria",
-        "quorum": "50% + 1 del capital (primera)",
-        "formalizacion": "Solo anotación en libro de variaciones de capital",
-        "protocolizacion": false,
-        "rppc": false,
-        "derecho_retiro": "Socios tienen derecho de retiro (Art. 213 LGSM)",
+        "tipo_asamblea": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
+        "quorum": "Según el órgano y convocatoria aplicables",
+        "formalizacion": "Libro de variaciones y requisitos del acto. Si se reembolsa a socios o se les libera de exhibiciones pendientes, aplicar publicidad y oposición del art. 9 LGSM.",
+        "protocolizacion": "Si se reforma el contrato o el acuerdo es de extraordinaria (arts. 194 y 216)",
+        "rppc": "Si se reforma el contrato o el acuerdo es de extraordinaria (arts. 194 y 216)",
+        "derecho_retiro": "Socios tienen derecho de retiro. Su ejercicio se rige por el Art. 220 LGSM: notificación fehaciente a la sociedad; surte efectos al fin del ejercicio en curso si se notifica antes del último trimestre, o al fin del ejercicio siguiente si se notifica después. El Art. 213 sólo define el capital variable.",
+        "efecto_fiscal": "Art. 78 LISR. Fracción I: calcular el excedente positivo del reembolso por acción sobre la CUCA por acción a la fecha del pago, multiplicado por las acciones reembolsadas. Sólo puede provenir de la CUFIN proporcional a esas acciones. Fracción II: comparar el capital contable del estado financiero aprobado para la reducción con la CUCA a la fecha de la reducción, limitar al importe de la reducción y restar la utilidad distribuida de la fracción I. Aplicar la CUFIN disponible sin duplicarla. Sobre la utilidad gravable sin CUFIN aplicar el factor 1.4286 y la tasa del art. 9. Conciliar los movimientos de CUCA y CUFIN y enterar conjuntamente ambos impuestos.",
         "limite": "No puede reducirse a menos del capital fijo mínimo",
         "fundamento": "Art. 213-215 LGSM"
       },
       "aumento_fijo": {
         "tipo_asamblea": "Extraordinaria",
-        "quorum": "75% (primera) / 50%+1 (segunda)",
+        "quorum": "Tres cuartas partes del capital (primera) / cualquier número de acciones representadas, con votación de por lo menos la mitad del capital (segunda)",
         "formalizacion": "Protocolización + inscripción RPPC",
         "protocolizacion": true,
         "rppc": true,
@@ -68,58 +73,90 @@
       },
       "disminucion_fijo": {
         "tipo_asamblea": "Extraordinaria",
-        "quorum": "75% (primera) / 50%+1 (segunda)",
-        "formalizacion": "Protocolización + inscripción RPPC + publicación para acreedores",
+        "quorum": "Tres cuartas partes del capital (primera) / cualquier número de acciones representadas, con votación de por lo menos la mitad del capital (segunda)",
+        "formalizacion": "Protocolización + inscripción RPPC + publicación en el sistema electrónico de la Secretaría de Economía",
         "protocolizacion": true,
         "rppc": true,
         "publicacion": true,
-        "fundamento": "Art. 182 Fracc. III, 9 LGSM"
+        "publicacion_canal": "Sistema electrónico de la Secretaría de Economía (Art. 9o LGSM, párrafo reformado DOF 13-06-2014)",
+        "oposicion_acreedores": "Desde que la sociedad toma la decisión y hasta cinco días después de la última publicación (Art. 9o LGSM)",
+        "efecto_fiscal": "Art. 78 LISR. Fracción I: calcular el excedente positivo del reembolso por acción sobre la CUCA por acción a la fecha del pago, multiplicado por las acciones reembolsadas. Sólo puede provenir de la CUFIN proporcional a esas acciones. Fracción II: comparar el capital contable del estado financiero aprobado para la reducción con la CUCA a la fecha de la reducción, limitar al importe de la reducción y restar la utilidad distribuida de la fracción I. Aplicar la CUFIN disponible sin duplicarla. Sobre la utilidad gravable sin CUFIN aplicar el factor 1.4286 y la tasa del art. 9. Conciliar los movimientos de CUCA y CUFIN y enterar conjuntamente ambos impuestos.",
+        "fundamento": "Art. 182 Fracc. III, 9o LGSM"
       }
     }
   },
-
   "srl_de_cv": {
     "nombre": "Sociedad de Responsabilidad Limitada de Capital Variable",
     "asamblea_socios": {
-      "quorum": "Mayoría del capital social, salvo pacto en estatutos",
-      "mayoria": "Mayoría de votos de los socios presentes (ordinaria) / Mayoría del capital total (extraordinaria)",
-      "fundamento": "Art. 77-78 LGSM",
-      "nota": "Cada parte social da derecho a un voto. Pueden celebrarse sin reunión física si estatutos lo permiten."
+      "regla_general": "Resoluciones por mayoría de votos de los socios que representen por lo menos la mitad del capital social, salvo que el contrato social exija una mayoría más elevada. En segunda reunión, por mayoría de votos cualquiera que sea la porción de capital representada.",
+      "fundamento_regla_general": "Art. 77 LGSM",
+      "modificacion_contrato_social": "Salvo pacto en contrario, mayoría de los socios que representen por lo menos las tres cuartas partes del capital social. Es una doble mayoría: de personas y de capital.",
+      "modificacion_unanimidad": "Se requiere unanimidad de votos para el cambio de objeto y para las reglas que determinen un aumento en las obligaciones de los socios.",
+      "fundamento_modificacion": "Art. 83 LGSM",
+      "advertencia": "No usar el Art. 77 como fundamento para modificar estatutos: el Art. 83 es la regla especial y exige tres cuartas partes del capital, no la mitad.",
+      "excepcion_art_65": "La cesión de partes sociales y la admisión de nuevos socios se deciden con el consentimiento de los socios que representen la mayoría del capital social, salvo que los estatutos pidan una proporción mayor (Art. 65 LGSM). Regla especial que prevalece sobre el Art. 83 aunque el acto modifique la escritura.",
+      "nota": "Votos según la aportación: uno por cada mil pesos o el múltiplo pactado, salvo partes privilegiadas (art. 79 LGSM). Revisar el contrato para la modalidad de reunión."
     },
     "cesion_partes_sociales": {
-      "requiere_asamblea": true,
-      "requiere_modificacion_estatutos": true,
-      "derecho_preferencia": "Socios tienen derecho de preferencia por 15 días (Art. 66 LGSM)",
-      "protocolizacion": true,
-      "rppc": true,
-      "fundamento": "Art. 65-66 LGSM"
+      "requiere_asamblea": "Consentimiento conforme al art. 65",
+      "requiere_modificacion_estatutos": "Sólo si la operación modifica cláusulas del contrato social",
+      "derecho_preferencia": "Si se autoriza la cesión a un extraño, los socios pueden adquirir en las mismas condiciones dentro de los 15 días contados desde la junta que la autorizó. Si concurren varios, participan en proporción a sus aportaciones (art. 66 LGSM).",
+      "aviso_fiscal": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "protocolizacion": "Si se reforma el contrato social",
+      "rppc": "Si se reforma el contrato social",
+      "fundamento": "Art. 65-66 LGSM",
+      "registro_publicidad": "Inscribir en el libro especial de socios y publicar el aviso en el sistema electrónico de Economía (art. 73 LGSM). Si se modifica el contrato social, formalizar la reforma ante fedatario y tramitar su inscripción."
     },
     "admision_nuevo_socio": {
-      "requiere_asamblea": "Extraordinaria (modifica estatutos)",
-      "consentimiento": "Mayoría del capital social",
-      "protocolizacion": true,
-      "rppc": true,
-      "fundamento": "Art. 65 LGSM"
+      "requiere_asamblea": "Consentimiento conforme al art. 65",
+      "consentimiento": "Consentimiento de los socios que representen la mayoría del capital social, salvo que los estatutos dispongan una proporción mayor (Art. 65 LGSM, regla especial frente al Art. 83)",
+      "aviso_fiscal": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "protocolizacion": "Si se reforma el contrato social",
+      "rppc": "Si se reforma el contrato social",
+      "fundamento": "Art. 65 LGSM",
+      "registro_publicidad": "Inscribir en el libro especial de socios y publicar el aviso en el sistema electrónico de Economía (art. 73 LGSM). Si se modifica el contrato social, formalizar la reforma ante fedatario y tramitar su inscripción."
     },
     "limite_socios": 50,
-    "limite_socios_fundamento": "Art. 61 LGSM"
+    "limite_socios_fundamento": "Art. 61 LGSM",
+    "aumento_capital": "En la S. de R.L., el art. 72 LGSM da a cada socio preferencia proporcional para suscribir las nuevas partes sociales en un aumento. El contrato social o el acuerdo de aumento puede suprimirla."
   },
-
   "sc": {
     "nombre": "Sociedad Civil",
-    "quorum": "Unanimidad salvo pacto en contrato social",
-    "cesion": {
-      "requiere": "Consentimiento de TODOS los socios (salvo pacto contrario)",
-      "fundamento": "Art. 2705 Código Civil Federal"
+    "ley_aplicable": "Código Civil de la entidad federativa donde se constituyó. El Código Civil Federal sólo rige en materia federal; la materia civil es local y los códigos estatales difieren en numeración y contenido. No le aplica la LGSM.",
+    "registro": "Registro de Sociedades Civiles, para que el contrato produzca efectos contra tercero (Art. 2694 CCF). NO se inscribe en el Registro Público de Comercio.",
+    "registro_disolucion": "La disolución debe constar en el Registro de Sociedades para surtir efecto contra tercero (Art. 2720 CCF)",
+    "modificacion_contrato": {
+      "requiere": "Consentimiento unánime de los socios",
+      "fundamento": "Art. 2698 CCF",
+      "nota": "El precepto no admite pacto en contrario"
     },
-    "fundamento_general": "Art. 2688-2735 Código Civil Federal"
+    "demas_asuntos": {
+      "requiere": "Mayoría de votos computada por cantidades. Cuando una sola persona represente el mayor interés y la sociedad tenga más de tres socios, se necesita además el voto de por lo menos la tercera parte de los socios.",
+      "fundamento": "Art. 2713 CCF"
+    },
+    "cesion": {
+      "requiere": "Consentimiento previo y unánime de los demás coasociados; sin él tampoco pueden admitirse nuevos socios, salvo pacto en contrario en uno y otro caso",
+      "fundamento": "Art. 2705 CCF"
+    },
+    "forma": "El contrato debe constar por escrito; en escritura pública cuando algún socio transfiera a la sociedad bienes cuya enajenación la requiera (Art. 2690 CCF)",
+    "excepcion": "Las sociedades de naturaleza civil que tomen la forma de una sociedad mercantil quedan sujetas al Código de Comercio (Art. 2695 CCF)",
+    "publicaciones": "No publica en el sistema electrónico de la Secretaría de Economía: ese sistema es para publicaciones de leyes mercantiles (Art. 50 Bis del Código de Comercio)",
+    "fundamento_general": "Art. 2688-2735 CCF y sus correlativos estatales"
   },
-
   "sas": {
     "nombre": "Sociedad por Acciones Simplificada",
     "constitucion": "Por medios electrónicos en portal de Secretaría de Economía",
-    "socios": "1 a más accionistas (PF únicamente)",
-    "tope_ingresos": 5000000,
+    "socios": "Una o más personas físicas",
+    "restriccion_control": "Las personas físicas no pueden ser simultáneamente accionistas de otra sociedad mercantil de las fracciones I a VII del Art. 1o LGSM si su participación les permite tener el control de esa sociedad o de su administración (Art. 260, primer párrafo)",
+    "tope_ingresos": {
+      "es_valor_que_caduca": true,
+      "monto_al_corte": 7678849.94,
+      "vigencia_del_monto": "Actualizado por Acuerdo DOF 26-12-2025",
+      "regla_actualizacion": "Se actualiza el 1 de enero de cada año con el factor del Art. 17-A del CFF; la Secretaría de Economía publica el factor en el DOF durante diciembre",
+      "fundamento": "Art. 260, segundo párrafo, LGSM",
+      "advertencia": "NO citar $5,000,000: es el monto original de 2016. No dar por vigente el monto de este archivo sin confirmar el último Acuerdo publicado para el ejercicio aplicable; si no puede confirmarse, dejar el marcador '[tope vigente conforme al último Acuerdo publicado en el DOF]'.",
+      "consecuencia_rebasar": "Obliga a transformarse en otro régimen societario; si los accionistas no lo hacen responden frente a terceros de forma subsidiaria, solidaria e ilimitada"
+    },
     "administracion": "El accionista o accionistas designan representante legal",
     "fundamento": "Art. 260-273 LGSM"
   }

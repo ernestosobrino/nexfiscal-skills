@@ -1,10 +1,8 @@
 {
-  "version": "1.0",
-  "ultima_actualizacion": "2026-03-28",
+  "version": "1.2",
+  "ultima_actualizacion": "2026-11-23",
   "fuente": "LFT Art. 20-21, 35, reforma subcontratación 2021",
-
   "contexto": "La reforma de subcontratación de 2021 endureció las consecuencias de simular una relación de servicios independientes cuando en realidad existe subordinación laboral. Si un contrato de servicios tiene elementos de relación laboral, el contratante puede enfrentar: demanda laboral con reconocimiento de antigüedad y prestaciones, cuotas IMSS omitidas con recargos y actualización, multas STPS, responsabilidad solidaria fiscal.",
-
   "señales_de_riesgo": [
     {
       "señal": "Horario fijo obligatorio",
@@ -77,13 +75,9 @@
       "recomendacion": "Si se incluye, limitar en tiempo (máximo 1-2 años), territorio y alcance. Incluir compensación económica."
     }
   ],
-
   "evaluacion": {
-    "0_2_señales": "Riesgo bajo — contrato probablemente válido como servicios independientes",
-    "3_4_señales": "Riesgo medio — se recomienda revisar y ajustar el contrato",
-    "5_mas_señales": "Riesgo alto — el contrato probablemente encubre una relación laboral. Se recomienda restructurar como contrato laboral o eliminar los elementos de subordinación."
+    "criterio": "Examinar prestación personal, pago y subordinación efectiva bajo los arts. 20 y 21 LFT. No calificar el contrato por el número de indicios. Documentar quién dirige y cómo se trabaja en la práctica."
   },
-
   "consecuencias_reclasificacion": [
     "Reconocimiento de relación laboral con antigüedad retroactiva",
     "Pago de salarios caídos, aguinaldo, vacaciones, prima vacacional proporcionales",
@@ -92,7 +86,6 @@
     "Responsabilidad solidaria fiscal (ISR retenido, cuotas IMSS)",
     "Posible denuncia penal por defraudación fiscal (Art. 108 CFF)"
   ],
-
   "subcontratacion_2021": {
     "regla": "Está PROHIBIDA la subcontratación de personal (poner trabajadores a disposición de otro)",
     "excepcion": "SOLO se permite subcontratación de SERVICIOS ESPECIALIZADOS con registro REPSE",
