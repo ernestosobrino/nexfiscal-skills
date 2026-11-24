@@ -10,6 +10,8 @@ Skills fiscales, laborales y legales para contadores en México, para usar dentr
 2. Pega la URL de este repositorio.
 3. Instala el plugin **nexfiscal** y autoriza el connector con tu cuenta de suscriptor NexFiscal.
 
+Si ya usas NexFiscal, actualiza el plugin desde el marketplace y comprueba que aparezca la versión **0.10.0**. Si tu interfaz conserva una versión anterior, vuelve a agregar el marketplace e instala la edición vigente. Los datos en línea del connector y las instrucciones instaladas en Claude se actualizan por separado.
+
 > **Al instalar, Claude te mostrará un aviso de seguridad** indicando que el
 > plugin incluye un connector (servidor MCP) externo. Es normal y esperado: ese
 > servidor es justamente el que entrega los valores fiscales vigentes. Abajo
