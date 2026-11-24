@@ -72,10 +72,10 @@ Mejoran mucho la recomendación (pregunta antes de llamar):
    monto). Si se desconocen, marca el escenario sin gastos como supuesto y deja pendiente la recomendación.
 4. ¿Es **socio o accionista de una PM**? (`es_socio_de_pm`). Si es socio, verifica el supuesto y las excepciones de la regla 3.13.9 RMF del ejercicio, incluidos sus requisitos.
 5. ¿Factura a **partes relacionadas**? (`factura_a_partes_relacionadas`)
-6. ¿Las utilidades se **distribuyen o se reinvierten**? (`dividendos`)
+6. ¿Las utilidades se **distribuyen o se reinvierten**? (`dividendos`). Si distribuye, solicita si provienen de CUFIN y qué porcentaje está sujeto a retención. Identifícalos en `dividendos_provienen_cufin` y `porcentaje_dividendos_sujeto_retencion` al comparar el costo.
 7. Solo arrendamiento: **predial anual** (`predial_anual`).
 8. ¿Persona física, moral o evaluar `ambos`? (`tipo_persona`). Para PM confirma residencia, socios exclusivamente personas físicas, ingresos del ejercicio anterior o proyección al inicio y exclusiones del art. 206 LISR. Para quienes cumplen todos los requisitos, RESICO PM es obligatorio. Mantén fuera del ranking las opciones con `aplicable: null` y explica qué dato falta.
-9. Para plataformas pregunta ejercicio, tipo de actividad, ingresos previos y demás fuentes, y si ejerció la opción de pagos definitivos del art. 113-B (`plataforma_ingresos_compatibles` y `plataforma_aviso_definitivo`). Identifica por separado la retención y su carácter provisional o definitivo. Para enajenación/servicios toma la tasa del ejercicio del connector.
+9. Para plataformas pregunta ejercicio, tipo de actividad, ingresos previos y demás fuentes, y si ejerció la opción de pagos definitivos del art. 113-B (`plataforma_ingresos_compatibles` y `plataforma_aviso_definitivo`). Reporta `retencion_isr` y `caracter_retencion`. Si es provisional o está por confirmar, presenta la retención por separado del impuesto anual y del ranking. Para enajenación/servicios toma la tasa del ejercicio del connector.
 10. Para RESICO PF solicita, si están disponibles, los doce importes cobrados sin IVA en `ingresos_mensuales_resico`; confirma que suman el ingreso anual. Si sólo se conoce el total, identifica la estimación. Distingue la determinación anual del art. 113-F de la opción de considerar definitivos los pagos mensuales y prescindir de la anual conforme a la RMF del ejercicio. Presenta los costos comerciales como estimaciones condicionadas a las obligaciones efectivas.
 
 ## Cómo presentar el comparativo
