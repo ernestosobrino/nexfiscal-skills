@@ -29,6 +29,14 @@ Esta skill genera documentos y análisis sobre legislación estable (los artícu
 - NUNCA uses valores de tu memoria ni de búsquedas en internet para montos que caducan; si el connector devuelve `{"error": {...}}`, dilo con claridad (si el código es `suscripcion_inactiva`, informa que la suscripción no está activa y que esos montos no pueden proporcionarse; el documento puede continuar sin ellos indicando "[monto conforme al valor vigente de la UMA]").
 - Si una familia de valores aún no está disponible en el connector (error `valores_no_disponibles_para_fecha` o `parametro_invalido` sobre la familia), indícalo y deja el monto referido en UMA (p. ej. "100 a 160,000 veces la UMA") sin convertirlo a pesos.
 
+Para topes y opciones consulta también `regimenes_fiscales` por fecha. Si se necesita una estimación, sigue el procedimiento de Régimen Fiscal Óptimo con `comparar_regimenes_fiscales`. Delega las comprobaciones de nómina y CFDI a las herramientas correspondientes.
+
+## Revisión fiscal del expediente
+
+Para cada parte distingue régimen y ejercicio del cobro. En 2027 la opción de pago mensual del IVA de RESICO conserva el traslado legal en la factura y las retenciones del acto. No pactes el porcentaje de pago como tasa del CFDI. Verifica aviso, meses completos, disminución exclusiva del IVA retenido al contribuyente en el mes y la prohibición de acreditar IVA de gastos o importaciones (LIF art. 25 fr. XVIII, RMF 3.13.38 y 3.13.39).
+
+La elección del ISR trimestral en RESICO, desde el primer trimestre de 2027 o el de inicio o reanudación, conserva los vencimientos mensuales del IVA y de las retenciones a terceros. Para PF rige la 3.13.35. Para PM rigen la [3.13.36 y la 3.13.16 de la RMF 2027](https://sidof.segob.gob.mx/notas/getNewsletter/29-12-2026/Vespertina/331786#page=445). Los provisionales se acreditan contra la anual. Si se solicita cuantificar, distingue las deducciones del trimestre de las acumuladas conforme al art. 211 y exige conciliar cualquier diferencia antes de enterar.
+
 ## Dos modos de operación
 
 ### Modo 1: Análisis de contrato existente
@@ -127,7 +135,12 @@ Verificar:
 > una persona moral, **hay retención del 1.25% aunque lo que se venda sea un
 > producto y no un servicio**. Aplica en compraventa mercantil, suministro,
 > distribución y en cualquier contrato en que la persona física enajene bienes.
-> No existe en la ley una excepción por tratarse de mercancía.
+> La venta de mercancía por sí sola no otorga una excepción. Antes de aplicar
+> cualquiera de los modelos de retención, revisa la [regla 3.13.26 de 2027](https://sidof.segob.gob.mx/notas/getNewsletter/29-12-2026/Vespertina/331786#page=443).
+> La PM queda relevada cuando la PF se dedica exclusivamente a actividades
+> agrícolas, ganaderas, silvícolas o pesqueras, la operación deriva de ellas,
+> el ingreso está exento conforme al art. 113-E, noveno párrafo, y el CFDI
+> lleva la leyenda obligatoria en Descripcion. Confirma todos los requisitos.
 >
 > **Cuidado con el espejismo del IVA.** En una venta de bienes por persona física
 > a persona moral **no hay retención de IVA**: el Art. 1o-A, fracc. II de la LIVA

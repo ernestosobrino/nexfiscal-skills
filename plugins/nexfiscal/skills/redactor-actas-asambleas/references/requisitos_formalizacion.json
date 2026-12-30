@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "ultima_actualizacion": "2026-11-23",
+  "version": "1.3",
+  "ultima_actualizacion": "2026-12-30",
   "fuente": "LGSM, Código de Comercio (Art. 50 Bis), Código Civil Federal, CFF (Arts. 27 y 32-B Ter), LISR (Arts. 10 y 78)",
   "nota_correccion": "Esta version corrige el canal de publicaciones societarias (sistema electronico de la Secretaria de Economia desde la reforma DOF 13-06-2014, no Diario Oficial ni periodico del domicilio) y agrega los efectos fiscales de los actos corporativos que antes no se senalaban.",
   "actos_corporativos": {
@@ -83,7 +83,7 @@
       "rppc": true,
       "publicacion": false,
       "aviso_sat": "Según la operación",
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo.",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo.",
       "fundamento": "Art. 182 Fracc. III, 194 LGSM",
       "tipo_asamblea": "Extraordinaria",
       "preferencia_srl": "En la S. de R.L., el art. 72 LGSM da a cada socio preferencia proporcional para suscribir las nuevas partes sociales en un aumento. El contrato social o el acuerdo de aumento puede suprimirla."
@@ -100,7 +100,7 @@
       "efecto_fiscal_critico": true,
       "fundamento": "Art. 182 Fracc. III, 9o LGSM; Art. 78 LISR",
       "tipo_asamblea": "Extraordinaria",
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
     },
     "aumento_capital_variable": {
       "acto": "Aumento de capital social VARIABLE",
@@ -114,7 +114,7 @@
       "tipo_asamblea": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
       "nota": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
       "preferencia_srl": "En la S. de R.L., el art. 72 LGSM da a cada socio preferencia proporcional para suscribir las nuevas partes sociales en un aumento. El contrato social o el acuerdo de aumento puede suprimirla.",
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
     },
     "disminucion_capital_variable": {
       "acto": "Disminución de capital social VARIABLE",
@@ -129,7 +129,7 @@
       "efecto_fiscal": "Art. 78 LISR. Fracción I: calcular el excedente positivo del reembolso por acción sobre la CUCA por acción a la fecha del pago, multiplicado por las acciones reembolsadas. Sólo puede provenir de la CUFIN proporcional a esas acciones. Fracción II: comparar el capital contable del estado financiero aprobado para la reducción con la CUCA a la fecha de la reducción, limitar al importe de la reducción y restar la utilidad distribuida de la fracción I. Aplicar la CUFIN disponible sin duplicarla. Sobre la utilidad gravable sin CUFIN aplicar el factor 1.4286 y la tasa del art. 9. Conciliar los movimientos de CUCA y CUFIN y enterar conjuntamente ambos impuestos.",
       "efecto_fiscal_critico": true,
       "nota": "Aplicar las condiciones de variación del contrato social (arts. 216 y 219 LGSM). En sociedades por acciones verificar que el contrato o la extraordinaria haya fijado los aumentos y las emisiones. Asentar el movimiento en el libro de variaciones; formalizar toda reforma estatutaria.",
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Revisar, por separado, el art. 76 fracc. XVI LISR en aportaciones recibidas en efectivo."
     },
     "modificacion_estatutos": {
       "acto": "Cualquier modificación a escritura/estatutos sociales",
@@ -171,7 +171,7 @@
       "rppc": false,
       "publicacion": true,
       "aviso_sat": true,
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 111, 128, 130 LGSM",
       "nota": "Inscribir la transmisión en el registro de acciones y publicar aviso conforme al art. 129 LGSM. Verificar las restricciones estatutarias."
     },
@@ -182,7 +182,7 @@
       "rppc": "Si se reforma el contrato social",
       "publicacion": true,
       "aviso_sat": true,
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 65-66 LGSM",
       "tipo_asamblea": "Consentimiento conforme al art. 65 LGSM",
       "mayoria": "Consentimiento de los socios que representen la mayoría del capital social, salvo que los estatutos pidan una proporción mayor (Art. 65 LGSM; regla especial frente al Art. 83)",
@@ -195,7 +195,7 @@
       "rppc": "Si se reforma el contrato social",
       "publicacion": true,
       "aviso_sat": true,
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 65 LGSM",
       "tipo_asamblea": "Consentimiento conforme al art. 65 LGSM",
       "mayoria": "Consentimiento de los socios que representen la mayoría del capital social, salvo proporción mayor en estatutos (Art. 65 LGSM)",
@@ -208,7 +208,7 @@
       "rppc": true,
       "publicacion": false,
       "aviso_sat": true,
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "fundamento": "Art. 50 LGSM",
       "nota": "El socio excluido tiene derecho a su cuota de liquidación. El pago de esa cuota puede tener efecto fiscal de reembolso (Art. 78 LISR)."
     },
@@ -264,7 +264,7 @@
       "rppc": false,
       "publicacion": false,
       "aviso_sat": true,
-      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
+      "aviso_sat_detalle": "Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).",
       "cuando_aplica": "Cada vez que haya modificación o incorporación respecto de esas personas: admisión y exclusión de socios, cesión de partes sociales, transmisión de acciones, cambio de administración",
       "fundamento": "Art. 27, apartado B, fracción VI del CFF",
       "nota": "Obligación independiente de la formalización societaria. Un acta correcta no la sustituye."
