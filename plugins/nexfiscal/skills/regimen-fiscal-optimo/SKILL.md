@@ -53,11 +53,13 @@ Llama a `estado_suscripcion` antes del primer análisis:
 | Herramienta | Úsala para |
 |---|---|
 | `comparar_regimenes_fiscales` | El comparativo completo: ISR por régimen, costos de cumplimiento, ranking y alertas (tope RESICO, umbral PF→PM) |
-| `consultar_valores_fiscales` | Datos sueltos: `familia: regimenes_fiscales` (catálogo con topes, restricciones, ventajas por régimen), `familia: costos_cumplimiento`, `familia: tarifa_resico_pf` (`periodicidad: mensual` o `anual`), `familia: tarifa_isr` con `periodicidad: anual` (Arts. 97/152) |
+| `consultar_valores_fiscales` | Datos sueltos: `familia: regimenes_fiscales` (catálogo con topes, restricciones, ventajas por régimen), `familia: costos_cumplimiento`, `familia: tarifa_resico_pf` (`periodicidad: mensual`, `trimestral` o `anual` según la fecha), `familia: tarifa_isr` con `periodicidad: anual` (Arts. 97/152) |
 | `calcular_nomina` | Cuando el usuario tenga empleados o quiera el escenario "ser empleado de mi propia PM": costo patronal completo (IMSS, INFONAVIT, ISN) |
 | `estado_suscripcion` | Verificación al inicio de la conversación |
 
 ## Datos que debes recabar (no asumas: pregunta lo que falte)
+
+Primero fija el ejercicio. Pasa `fecha_calculo` al comparador y la misma `fecha` a las consultas de catálogo. En escenarios futuros consulta la fecha proyectada de forma explícita. Si falta una vigencia, informa el faltante y evita extrapolar la última tabla.
 
 Mínimos:
 1. **Actividad o giro** — mapéala al enum: `servicios_profesionales`
@@ -74,9 +76,16 @@ Mejoran mucho la recomendación (pregunta antes de llamar):
 5. ¿Factura a **partes relacionadas**? (`factura_a_partes_relacionadas`)
 6. ¿Las utilidades se **distribuyen o se reinvierten**? (`dividendos`). Si distribuye, solicita si provienen de CUFIN y qué porcentaje está sujeto a retención. Identifícalos en `dividendos_provienen_cufin` y `porcentaje_dividendos_sujeto_retencion` al comparar el costo.
 7. Solo arrendamiento: **predial anual** (`predial_anual`).
-8. ¿Persona física, moral o evaluar `ambos`? (`tipo_persona`). Para PM confirma residencia, socios exclusivamente personas físicas, ingresos del ejercicio anterior o proyección al inicio y exclusiones del art. 206 LISR. Para quienes cumplen todos los requisitos, RESICO PM es obligatorio. Mantén fuera del ranking las opciones con `aplicable: null` y explica qué dato falta.
+8. ¿Persona física, moral o evaluar `ambos`? (`tipo_persona`). Para PM confirma residencia, socios exclusivamente personas físicas, ingresos del ejercicio anterior o proyección al inicio y exclusiones del art. 206 LISR. Consulta `regimenes_fiscales` a la fecha solicitada. En 2026, cuando se cumplen los requisitos del art. 206, RESICO PM es obligatorio. Desde 2027 es optativo. Confirma `pm_procede_general` de forma independiente. Si procede, compara ambas alternativas antes de la elección y comprueba avisos, exclusiones y antecedentes de salida o reingreso. Al exceder el tope durante el ejercicio, el cambio opera al ejercicio siguiente. Verifica las reglas 3.13.2, 3.13.27 y 3.13.28 de la RMF 2027. Mantén fuera del ranking las opciones con `aplicable: null` y explica qué dato falta.
 9. Para plataformas pregunta ejercicio, tipo de actividad, ingresos previos y demás fuentes, y si ejerció la opción de pagos definitivos del art. 113-B (`plataforma_ingresos_compatibles` y `plataforma_aviso_definitivo`). Reporta `retencion_isr` y `caracter_retencion`. Si es provisional o está por confirmar, presenta la retención por separado del impuesto anual y del ranking. Para enajenación/servicios toma la tasa del ejercicio del connector.
-10. Para RESICO PF solicita, si están disponibles, los doce importes cobrados sin IVA en `ingresos_mensuales_resico`; confirma que suman el ingreso anual. Si sólo se conoce el total, identifica la estimación. Distingue la determinación anual del art. 113-F de la opción de considerar definitivos los pagos mensuales y prescindir de la anual conforme a la RMF del ejercicio. Presenta los costos comerciales como estimaciones condicionadas a las obligaciones efectivas.
+10. Para RESICO PF solicita, si están disponibles, los doce importes cobrados sin IVA en `ingresos_mensuales_resico`; confirma que suman el ingreso anual. Si sólo se conoce el total, identifica la estimación. El escenario anual del art. 113-F sin desglose queda fuera del ranking. En 2027 los pagos de la regla 3.13.7 son definitivos para los ingresos RESICO. Verifica otras rentas, copropiedad y excepciones. Para el tope confirma la suma aplicable de sueldos, intereses y actividad, y anualiza el ejercicio inicial corto conforme al art. 113-E. Al rebasarlo, separa el cambio de régimen desde el mes siguiente y conserva los pagos previos. Revisa exclusiones y la aclaración exigida en 3.13.9 para socios exceptuados. Presenta los costos comerciales como estimaciones condicionadas a las obligaciones efectivas.
+
+## Opciones de RESICO en 2027
+
+- **ISR trimestral.** Confirma la elección desde el primer trimestre que corresponda. Para PF envía `isr_trimestral_resico_pf: true` con los doce meses y muestra `isr_por_trimestre` conforme a la regla 3.13.35. Para PM explica la opción de provisionales del art. 211 y regla 3.13.36, salvo liquidación. El comparador de PM estima el ejercicio, sin calcular anticipos trimestrales. La periodicidad del IVA sigue siendo mensual.
+- **IVA mensual.** Consulta `opcion_iva`, sus condiciones y fuente en el régimen correspondiente. La LIF, art. 25 fr. XVIII, y las reglas 3.13.38 y 3.13.39 cubren a PF y PM. Distingue el traslado legal en cada CFDI de la opción de pago en la declaración. Verifica aviso al SAT dentro del plazo desde el primer cobro del año, selección de “Sí” en el formulario y permanencia durante el ejercicio. La declaración se presenta con ISR y vence ordinariamente el 17 del mes siguiente. Si optó por ISR trimestral, confirma con el SAT el trámite mensual de IVA en los meses sin ISR. Conserva registro y soporte documental incluso bajo las facilidades de PF.
+- **Simulación.** Usa una llamada por persona y mes completo con `tipo_persona` igual a `pf` o `pm` y `fecha_calculo` del mes. En `iva_resico` solicita `cobros_gravados` sin IVA, `iva_retenido` al contribuyente, `importaciones_acumuladas_previas` del ejercicio y `importaciones_mes`. Distingue tasa cero de exención. Excluye exentos, no objeto e importaciones tangibles de la base mensual. Confirma los ceros. Solo marca `opcion_valida` si se acreditaron requisitos, aviso y vigencia. Sin confirmación presenta una simulación condicionada.
+- **Comparación.** Si se conocen `iva_causado_ordinario` e `iva_acreditable_ordinario`, pasa ambos en el mismo objeto. Muestra `iva_mes` aparte del ranking anual. En la opción solo se disminuyen retenciones del mes. No se acredita IVA de gastos o importaciones. Las importaciones tangibles se pagan por separado a la tasa legal. Rebasar el límite anual de importaciones termina la opción el mes siguiente. Salir de RESICO la termina en el mes de salida. La diferencia entre el traslado y el pago opcional no genera ingreso para ISR. No recomiendes una elección anual con un único mes.
 
 ## Cómo presentar el comparativo
 
@@ -108,9 +117,8 @@ ingreso, notas) más `ranking` y `alertas`. Con eso:
   dividendos al distribuir y cuesta más administrarla; si se reinvierte, la
   balanza cambia — usa la opción `dividendos: reinvertir` para mostrarlo.
 - **RESICO vs AEP**: pocos gastos deducibles favorecen RESICO; muchos gastos
-  favorecen AEP. El comparativo lo evidencia — tu papel es explicarlo.
-- **Cambio de régimen**: el aviso ante el SAT (regla general: enero del
-  ejercicio o dentro del mes siguiente al supuesto), consecuencias de salir
+  favorecen AEP. El efecto depende de los cobros y gastos. Compara también el IVA por separado.
+- **Cambio de régimen**: los avisos y plazos del SAT para el supuesto y ejercicio, consecuencias de salir
   de RESICO por rebasar el tope, y que el RIF ya no admite nuevos inscritos
   (solo quienes permanecen en transición).
 - **Escenario "asalariado de mi propia PM"**: cotízalo aparte con
@@ -137,7 +145,7 @@ Profesional, arrendamiento (deducción ciega vs gastos reales), plataformas
 tecnológicas (retención y opción definitiva cuando proceda), PM régimen general y RESICO PM**;
 Sociedad Civil se presenta cualitativamente. Es una **aproximación anual**:
 no modela pagos provisionales, coeficiente de utilidad ni flujo mensual, y
-deja fuera IMSS/ISN/nómina e IVA. El tratamiento del IVA depende de la actividad y las circunstancias. Cotiza el costo laboral con `calcular_nomina`. AGAPES, coordinados y Título III se
+deja fuera IMSS, ISN y nómina. El IVA mensual se muestra por separado cuando se solicita. Cotiza el costo laboral con `calcular_nomina`. AGAPES, coordinados y Título III se
 comentan solo cualitativamente. La decisión final de cambio de régimen es
 del contribuyente con su contador.
 
