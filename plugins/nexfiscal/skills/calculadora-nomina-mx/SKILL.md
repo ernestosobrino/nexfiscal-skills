@@ -71,6 +71,7 @@ Llama a `estado_suscripcion` antes del primer cálculo:
 - Pide la prima declarada de riesgos de trabajo o la clase I–V si corresponde usar prima media. Si se desconoce, presenta cualquier escenario como estimación y deja la prima por confirmar.
 - Verifica el área del salario mínimo y el salario diario. Si el trabajador percibe como cuota diaria el salario mínimo, el art. 36 LSS pone a cargo del patrón la cuota obrera. Muestra por separado la cuota calculada, lo que absorbe el patrón y lo descontado al trabajador.
 - Confirma si en todo el mes percibe únicamente un salario mínimo (`solo_salario_minimo_en_mes`) para aplicar el art. 96 LISR. Para el subsidio solicita el ingreso gravado del mes calendario y el subsidio previo del mes (`ingreso_gravado_calendario_mes` y `subsidio_previo_mes`). Si faltan acumulados, identifica la retención o subsidio pendiente de conciliación mensual.
+- Para enero de 2027 consulta la vigencia transitoria del subsidio y la UMA por fecha de pago. En febrero vuelve a consultar ambas. Si falta el valor oficial, detén el cálculo. El subsidio aplicado se limita al ISR causado. El excedente no se entrega, no se traslada al siguiente mes y no se acredita contra el ISR del patrón o retenido a terceros. Distingue subsidio causado, aplicado y entregado en CFDI. En 2027 cita los anexos 3 y 7 de la RMF, criterio 45/ISR/PI y derogación de 36/ISR/N. Para un dictamen solicita RC-026 al connector.
 - `fecha_calculo` sólo para cálculos retroactivos o de otra fecha.
 
 ### Para finiquito (`calcular_finiquito`)

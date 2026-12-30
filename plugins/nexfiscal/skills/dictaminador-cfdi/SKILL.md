@@ -51,7 +51,7 @@ Llama a `estado_suscripcion` antes del primer dictamen:
 |---|---|
 | `consultar_valores_fiscales` con `familia: catalogos_cfdi` | Los 11 catálogos vigentes del Anexo 20 (c_FormaPago, c_MetodoPago, c_TipoDeComprobante, c_Exportacion, c_ObjetoImp, c_TipoRelacion, c_Impuesto, c_TipoFactor, c_Moneda, c_RegimenFiscal, c_UsoCFDI). **Una vez por fecha de emisión**, antes del primer dictamen |
 | `consultar_valores_fiscales` con `familia: compatibilidad_usocfdi` | La matriz OFICIAL uso CFDI → regímenes receptores válidos (columna del catálogo del SAT). Una vez por fecha de emisión |
-| `consultar_valores_fiscales` con `familia: reglas_cfdi` | Las 25 reglas de consistencia (RC-001 a RC-025) con condición, validación, severidad y fundamento. Una vez por fecha de emisión |
+| `consultar_valores_fiscales` con `familia: reglas_cfdi` | Las reglas vigentes de consistencia y las alertas fiscales con condición, validación, severidad y fundamento. Una vez por fecha de emisión |
 | `consultar_rfc_listas_sat` | **En cada dictamen**, con los RFC individuales de emisor y receptor (acepta hasta 50 por llamada — junta los de varios XML). También suelto: "¿este RFC está en el 69-B?" |
 | `estado_suscripcion` | Verificación al inicio |
 
@@ -86,6 +86,12 @@ Obtén primero catálogos, compatibilidad y reglas del connector (para la fecha 
   que no excedan saldos.
 
 - **Tipo N (Nómina) y T (Traslado)**. Aplica los controles comunes del connector. Verifica la ausencia de FormaPago en ambos tipos y que el SubTotal de T sea cero. Revisa por separado el complemento de nómina o, cuando corresponda, Carta Porte. Si faltan las reglas específicas, identifica qué aspectos quedan pendientes y limita la conclusión a los campos comprobados.
+
+### Subsidio al empleo y RESICO
+
+- En nómina con el decreto del 1 de mayo de 2024 y sus reformas, distingue `OtroPago@TipoOtroPago="002"`, `OtroPago@Importe` y `SubsidioAlEmpleo@SubsidioCausado`. Un importe entregado de cero puede coexistir con subsidio causado positivo. Para enero de 2027 coteja el segundo transitorio del decreto del 28 de diciembre de 2026 usando `subsidio_empleo` y `uma` a la fecha de pago. Revisa periodo, acumulados, ajustes y sustituciones.
+- Para revisiones de 2027 consulta también `reglas_cfdi` a la fecha de revisión y cita la fuente de RC-026. Si se declaró un importe entregado positivo, presenta una advertencia fiscal. Contrasta el pago con dispersión y declaraciones antes de concluir que hubo acreditamiento contra ISR del patrón o retenido a terceros. El XML solo no lo acredita. Revisa el criterio 45/ISR/PI del Anexo 3, incluida la participación en la práctica. El Anexo 7 derogó el criterio 36/ISR/N sobre devolución del remanente. Separa hechos de ejercicios anteriores y sus reglas. No emitas un rechazo técnico ni atribuyas retroactivamente la regla a la emisión original.
+- La opción de pago del IVA en RESICO de la LIF 2027, art. 25 fr. XVIII, conserva la tasa de traslado que corresponda a cada operación. Usa RC-015 y el catálogo vigente. Si el contribuyente eligió la opción, revisa por separado la falta de derecho al acreditamiento del IVA de compras e importaciones.
 
 ## Errores comunes a destacar proactivamente
 

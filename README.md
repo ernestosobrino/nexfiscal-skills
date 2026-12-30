@@ -10,7 +10,7 @@ Skills fiscales, laborales y legales para contadores en México, para usar dentr
 2. Pega la URL de este repositorio.
 3. Instala el plugin **nexfiscal** y autoriza el connector con tu cuenta de suscriptor NexFiscal.
 
-Si ya usas NexFiscal, abre **Plugins → Agregar → Administrar marketplaces**. En el menú de **nexfiscal-skills** elige **Buscar actualizaciones**. Cuando Claude confirme la sincronización, vuelve a abrir o recarga la ficha de NexFiscal en **Tus plugins**. Comprueba que indique **v0.10.1**, nueve skills y el conector conectado. Abre un chat nuevo para usar la edición actualizada. Los datos en línea del connector y las instrucciones instaladas en Claude se actualizan por separado.
+Si ya usas NexFiscal, abre **Plugins → Agregar → Administrar marketplaces**. En el menú de **nexfiscal-skills** elige **Buscar actualizaciones**. Cuando Claude confirme la sincronización, vuelve a abrir o recarga la ficha de NexFiscal en **Tus plugins**. Comprueba que indique **v0.11.0**, nueve skills y el conector conectado. Abre un chat nuevo para usar la edición actualizada. Los datos en línea del connector y las instrucciones instaladas en Claude se actualizan por separado.
 
 > **Al instalar, Claude te mostrará un aviso de seguridad** indicando que el
 > plugin incluye un connector (servidor MCP) externo. Es normal y esperado: ese
