@@ -30,6 +30,14 @@ Esta skill genera documentos y análisis sobre legislación estable (los artícu
 - NUNCA uses valores de tu memoria ni de búsquedas en internet para montos que caducan; si el connector devuelve `{"error": {...}}`, dilo con claridad (si el código es `suscripcion_inactiva`, informa que la suscripción no está activa y que esos montos no pueden proporcionarse; el documento puede continuar sin ellos indicando "[monto conforme al valor vigente de la UMA]").
 - Si una familia de valores aún no está disponible en el connector (error `valores_no_disponibles_para_fecha` o `parametro_invalido` sobre la familia), indícalo y deja el monto referido en UMA (p. ej. "100 a 160,000 veces la UMA") sin convertirlo a pesos.
 
+Para topes y opciones consulta también `regimenes_fiscales` por fecha. Si se necesita una estimación, sigue el procedimiento de Régimen Fiscal Óptimo con `comparar_regimenes_fiscales`. Delega las comprobaciones de nómina y CFDI a las herramientas correspondientes.
+
+## Revisión fiscal del expediente
+
+En constitución, cambios de socios o control y liquidación revisa residencia, integración exclusiva por PF, control en otras sociedades, partes relacionadas y demás exclusiones del art. 206 LISR. Separa el acuerdo corporativo de la elección fiscal, sus avisos y sus fechas. Desde 2027 RESICO PM es opcional. Al entrar en liquidación queda excluida la facilidad trimestral.
+
+La elección del ISR trimestral en RESICO, desde el primer trimestre de 2027 o el de inicio o reanudación, conserva los vencimientos mensuales del IVA y de las retenciones a terceros. Para PF rige la 3.13.35. Para PM rigen la [3.13.36 y la 3.13.16 de la RMF 2027](https://sidof.segob.gob.mx/notas/getNewsletter/29-12-2026/Vespertina/331786#page=445). Los provisionales se acreditan contra la anual. Si se solicita cuantificar, distingue las deducciones del trimestre de las acumuladas conforme al art. 211 y exige conciliar cualquier diferencia antes de enterar.
+
 ## Datos a solicitar al usuario
 
 Antes de redactar, necesitas como MÍNIMO:
@@ -482,7 +490,7 @@ al cálculo profesional.
   y accionistas la clave del RFC de cada socio o accionista y, **en cada acta de
   asamblea, el RFC de quienes concurran** a ella (Art. 27, apartado B, fracc. V
   del CFF). Incluye el campo en la lista de asistencia.
-- **Aviso de socios o accionistas.** Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF 2026, regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Pedir participaciones y conservar acuse.
+- **Aviso de socios o accionistas.** Si cambia la información reportable, presentar la ficha 38/CFF del Anexo 2 de la RMF del ejercicio (2026 y 2027), regla 2.4.14, dentro de los 30 días hábiles posteriores a la modificación o incorporación (arts. 12 y 27, apartado B, fracc. VI CFF). Verificar el plazo de la ficha vigente y el segundo transitorio de la RMF 2027. Pedir participaciones y conservar acuse.
 - **Beneficiario controlador.** Integrar y conservar el expediente de beneficiario controlador. Si cambia la identidad o participación, actualizarlo dentro de los 15 días naturales siguientes. Proporcionarlo al SAT cuando lo requiera (arts. 32-B Ter a Quinquies CFF).
 - **Reembolso de capital.** Art. 78 LISR. Fracción I: calcular el excedente positivo del reembolso por acción sobre la CUCA por acción a la fecha del pago, multiplicado por las acciones reembolsadas. Sólo puede provenir de la CUFIN proporcional a esas acciones. Fracción II: comparar el capital contable del estado financiero aprobado para la reducción con la CUCA a la fecha de la reducción, limitar al importe de la reducción y restar la utilidad distribuida de la fracción I. Aplicar la CUFIN disponible sin duplicarla. Sobre la utilidad gravable sin CUFIN aplicar el factor 1.4286 y la tasa del art. 9. Conciliar los movimientos de CUCA y CUFIN y enterar conjuntamente ambos impuestos. Solicitar estado financiero aprobado, fechas, importe, participaciones y saldos actualizados antes de cuantificar.
 
